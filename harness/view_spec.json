@@ -1,0 +1,230 @@
+{
+ "EFCS-1 (harness)": {
+  "color": [
+   1.0,
+   0.5,
+   0.0
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "WING-1 (harness)": {
+  "color": [
+   1.0,
+   0.5,
+   0.0
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "FEEDER-1 (harness)": {
+  "color": [
+   0.9,
+   0.1,
+   0.1
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "EFCS-2 (harness)": {
+  "color": [
+   0.55,
+   0.25,
+   0.85
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "WING-2 (harness)": {
+  "color": [
+   0.55,
+   0.25,
+   0.85
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "FEEDER-2 (harness)": {
+  "color": [
+   0.9,
+   0.1,
+   0.1
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "CABIN (harness)": {
+  "color": [
+   0.0,
+   0.8,
+   0.85
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "HYD-GREEN (tube)": {
+  "color": [
+   0.1,
+   0.7,
+   0.2
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "HYD-YELLOW (tube)": {
+  "color": [
+   1.0,
+   0.85,
+   0.0
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "HYD-BLUE (tube)": {
+  "color": [
+   0.15,
+   0.35,
+   0.95
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Avionics rack L (side 1)": {
+  "color": [
+   0.22,
+   0.23,
+   0.26
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Avionics rack R (side 2)": {
+  "color": [
+   0.22,
+   0.23,
+   0.26
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Elevator-THS actuator (tail)": {
+  "color": [
+   0.22,
+   0.23,
+   0.26
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Slat actuator R": {
+  "color": [
+   0.22,
+   0.23,
+   0.26
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Slat actuator L": {
+  "color": [
+   0.22,
+   0.23,
+   0.26
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Pylon power connector R": {
+  "color": [
+   0.22,
+   0.23,
+   0.26
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Pylon power connector L": {
+  "color": [
+   0.22,
+   0.23,
+   0.26
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Frames (display)": {
+  "color": [
+   0.8,
+   0.82,
+   0.86
+  ],
+  "opacity": 0.55,
+  "visible": true
+ },
+ "Stringers (display)": {
+  "color": [
+   0.7,
+   0.72,
+   0.76
+  ],
+  "opacity": 0.55,
+  "visible": true
+ },
+ "Floor beams (display)": {
+  "color": [
+   0.62,
+   0.64,
+   0.68
+  ],
+  "opacity": 0.55,
+  "visible": true
+ },
+ "Bulkheads (display)": {
+  "color": [
+   0.72,
+   0.74,
+   0.8
+  ],
+  "opacity": 0.55,
+  "visible": true
+ },
+ "Ribs R (display)": {
+  "color": [
+   0.66,
+   0.7,
+   0.78
+  ],
+  "opacity": 0.55,
+  "visible": true
+ },
+ "Ribs L (display)": {
+  "color": [
+   0.66,
+   0.7,
+   0.78
+  ],
+  "opacity": 0.55,
+  "visible": true
+ },
+ "Spars and center box (display)": {
+  "color": [
+   0.58,
+   0.62,
+   0.7
+  ],
+  "opacity": 0.55,
+  "visible": true
+ },
+ "OML Viz": {
+  "color": [
+   0.85,
+   0.88,
+   0.92
+  ],
+  "opacity": 0.12,
+  "visible": true
+ },
+ "WINDOWS": {
+  "visible": false
+ }
+}

@@ -1,0 +1,333 @@
+top-level blocks 302 total 949 leaves 332
+
+### 01 - Detailed Fuselage Controls
+  [108] Nose length                            core.var  = 5.8 length
+  [110] Barrel center Z                        core.var  = 0 length
+  [112] Tail end Z                             core.var  = 1.1 length
+  [114] Tail end half height                   core.var  = 0.25 length
+  [116] Tail end half width                    core.var  = 0.15 length
+  [124] Nose cap length                        core.var  = 0.5 length
+  [126] Nose cap rho                           core.var  = 0.4142
+  [221] Floating Comment_0                     literal:text  = {"string": ""}
+  [223] Nose tip                               core.var  = [{"isFinite": true, "val": 0.0}, {"isFinite": true, "val": 0
+  [227] Tail end center                        core.var  <- Point_19 (point)
+  [230] Fuselage radius                        core.var  <- result_75 (divide)
+  [232] Barrel start X                         core.var  <- result_76 (add)
+  [234] Crown Z                                core.var  <- result_77 (add)
+  [236] Keel Z                                 core.var  <- result_78 (subtract)
+
+### 02 - Top Rail
+  [118] Top tail length                        core.var  = 9 length
+  [326] Top barrel length                      core.var  <- result_120 (subtract)
+  [328] Top nose angle                         core.var  = 0.959931 angle
+  [330] Top nose start weight                  core.var  = 2.5 length
+  [332] Top nose end weight                    core.var  = 1.2 length
+  [334] Top tail angle                         core.var  = 0.139626 angle
+  [336] Top tail start weight                  core.var  = 3 length
+  [338] Top tail end weight                    core.var  = 2 length
+  [341] Top barrel start                       core.var  <- Point_8 (point)
+  [345] Top tail end                           core.var  <- Point_10 (point)
+  [348] Top nose                               core.var  <- Spline_39 (user_func_43de2247_60bd_4128_bd37_7cc856ef011b)
+  [351] TOP                                    core.var  <- Polycurve_14 (user_func_0179b5e6_0066_4724_a29e_aec5ed976703)
+
+### 03 - Bottom Rail
+  [120] Bottom tail length                     core.var  = 13.5 length
+  [354] Bottom barrel length                   core.var  <- result_122 (subtract)
+  [356] Bottom nose angle                      core.var  = 1.13446 angle
+  [358] Bottom nose start weight               core.var  = 2 length
+  [360] Bottom nose end weight                 core.var  = 1.2 length
+  [362] Bottom tail angle                      core.var  = 0.244346 angle
+  [364] Bottom tail start weight               core.var  = 4 length
+  [366] Bottom tail end weight                 core.var  = 2.5 length
+  [369] Bottom barrel start                    core.var  <- Point_11 (point)
+  [373] Bottom tail end                        core.var  <- Point_13 (point)
+  [376] Bottom nose                            core.var  <- Spline_35 (user_func_43de2247_60bd_4128_bd37_7cc856ef011b)
+  [379] BOTTOM                                 core.var  <- Polycurve_15 (user_func_0179b5e6_0066_4724_a29e_aec5ed976703)
+
+### 04 - Side Rail
+  [122] Side tail length                       core.var  = 11 length
+  [380] Floating Comment_1                     literal:text  = {"string": ""}
+  [383] Side barrel length                     core.var  <- result_124 (subtract)
+  [385] Side nose angle                        core.var  = 1.0472 angle
+  [387] Side nose start weight                 core.var  = 2.2 length
+  [389] Side nose end weight                   core.var  = 1.3 length
+  [391] Side tail angle                        core.var  = 0.174533 angle
+  [393] Side tail start weight                 core.var  = 3.5 length
+  [395] Side tail end weight                   core.var  = 2.5 length
+  [397] Side barrel start                      core.var  <- Point_14 (point)
+  [399] Side tail end                          core.var  <- Point_16 (point)
+  [402] Side nose                              core.var  <- Spline_37 (user_func_43de2247_60bd_4128_bd37_7cc856ef011b)
+  [405] SIDE                                   core.var  <- Polycurve_16 (user_func_0179b5e6_0066_4724_a29e_aec5ed976703)
+  [414] Polycurve List_7                       user_func_c4725a52_afab_4039_954c_466c51f1f07c
+  [419] Profile_3                              user_func_3badc8a0_3c00_46f5_bdb5_7c2c767895e2
+  [428] Polycurve List_3                       user_func_a45dcf92_ab36_44dd_935e_ad16196f229f
+  [433] Profile_1                              user_func_80afd43c_ab35_40de_8113_40add0458c2c
+
+### 05 - Nose Cap
+  [435] Nose tip trim                          core.var  = 0.0002 length
+  [440] Nose cap station                       core.var  <- Any_79 (translate)
+  [443] Nose cap plane                         core.var  <- Plane_1 (plane_from_normal)
+  [446] TOP RAIL pieces                        core.var  <- Curve List_26 (trim_curve_by_body)
+  [449] TOP RAIL                               core.var  <- Any_80 (core.list_element)
+  [451] NOSE TOP                               core.var  <- Spline_34 (user_func_fa8c28c2_8e34_4fa8_a832_09bcb81f989e)
+  [454] BOTTOM RAIL pieces                     core.var  <- Curve List_27 (trim_curve_by_body)
+  [457] BOTTOM RAIL                            core.var  <- Any_82 (core.list_element)
+  [459] NOSE BOTTOM                            core.var  <- Spline_36 (user_func_fa8c28c2_8e34_4fa8_a832_09bcb81f989e)
+  [462] SIDE RAIL pieces                       core.var  <- Curve List_28 (trim_curve_by_body)
+  [465] SIDE RAIL                              core.var  <- Any_84 (core.list_element)
+  [467] NOSE SIDE                              core.var  <- Spline_38 (user_func_fa8c28c2_8e34_4fa8_a832_09bcb81f989e)
+  [472] Nose tip trim station                  core.var  <- Any_110 (translate)
+  [475] Nose tip trim plane                    core.var  <- Plane_12 (plane_from_normal)
+  [478] NOSE TOP pieces                        core.var  <- Curve List_29 (trim_curve_by_body)
+  [481] NOSE TOP TRIMMED                       core.var  <- Any_111 (core.list_element)
+  [484] NOSE SIDE pieces                       core.var  <- Curve List_30 (trim_curve_by_body)
+  [487] NOSE SIDE TRIMMED                      core.var  <- Any_112 (core.list_element)
+  [490] NOSE BOTTOM pieces                     core.var  <- Curve List_31 (trim_curve_by_body)
+  [493] NOSE BOTTOM TRIMMED                    core.var  <- Any_113 (core.list_element)
+
+### 06 - Spine
+  [499] Spine                                  core.var  <- Line_10 (two_point_line)
+
+### 07 - Fuselage Sweeps
+  [128] Upper section rho                      core.var  = 0.4142
+  [130] Lower section rho                      core.var  = 0.4142
+  [500] Floating Comment_2                     literal:text  = {"string": ""}
+  [502] Crown and keel tangent                 core.var  = (0, 1, 0)
+  [504] Side tangent                           core.var  = (0, 0, 1)
+  [506] UPPER SWEEP                            core.var  <- Implicit Body_0 (ntoptoolkits.modeling.conic_section_sweep_by_tangent)
+  [508] LOWER SWEEP                            core.var  <- Implicit Body_1 (ntoptoolkits.modeling.conic_section_sweep_by_tangent)
+  [510] Nose cap spine                         core.var  <- Line_11 (two_point_line)
+  [512] NOSE UPPER SWEEP                       core.var  <- Implicit Body_20 (ntoptoolkits.modeling.conic_section_sweep_by_tangent)
+  [514] NOSE LOWER SWEEP                       core.var  <- Implicit Body_21 (ntoptoolkits.modeling.conic_section_sweep_by_tangent)
+  [517] Sweep tail cut plane                   core.var  <- Plane_3 (plane_from_normal)
+  [518] Sweep tail cut                         core.var  <- Sweep tail cut plane (core.var)
+  [521] Nose tip cut                           core.var  <- Plane_13 (plane_from_normal)
+  [523] Nose cap blend length                  core.var  = 0.02 length
+  [525] Blend const 0.5                        core.var  = 0.5
+  [527] Blend const 0                          core.var  = 0
+  [529] Blend const 1                          core.var  = 1
+  [531] Blend const 6                          core.var  = 6
+  [533] Blend const 15                         core.var  = 15
+  [535] Blend const 10                         core.var  = 10
+  [539] Nose cap blend t                       core.var  <- Scalar Field_4 (clamp)
+  [546] Nose cap blend weight                  core.var  <- result_189 (multiply)
+  [551] FUSELAGE SWEEP HALF                    core.var  <- Implicit Body_24 (boolean_intersect)
+  [556] NOSE CAP HALF                          core.var  <- Implicit Body_25 (boolean_intersect)
+  [560] Fuselage half field                    core.var  <- result_192 (add)
+  [561] FUSELAGE HALF                          core.var  <- Fuselage half field (core.var)
+  [577] Mirrored coordinates                   core.var  <- Vector Field_0 (vector_field_from_components)
+  [565] X field plane                          core.var  <- Plane_4 (plane_from_normal)
+  [571] Abs y field                            core.var  <- result_111 (abs)
+  [569] Y field plane                          core.var  <- Plane_5 (plane_from_normal)
+  [575] Z field plane                          core.var  <- Plane_6 (plane_from_normal)
+  [593] Fuselage bounds                        core.var  <- Bounding Box_0 (create_bounding_box)
+  [596] FUSELAGE                               core.var  <- Scalar Field_1 (set_bounding_box)
+
+### 08 - Wing
+  [102] Wing Span                              core.var  = 58.8264 length
+  [104] Sweep Angle                            core.var  = 0.523599 angle
+  [106] TE Inner Angle                         core.var  = 0.174533 angle
+  [132] Wing root chord                        core.var  = 6 length
+  [134] Wing tip chord                         core.var  = 1.5 length
+  [136] Wing position                          core.var  = 13.5 length
+  [138] Wing root Z                            core.var  = -1.4 length
+  [140] Wing kink fraction                     core.var  = 0.35
+  [144] Wing airfoil                           core.var  = {"string": "2415"}
+  [279] Wing taper ratio                       core.var  <- result_125 (divide)
+  [246] Wing root LE                           core.var  <- Point_22 (point)
+  [284] Wing edges                             core.var  <- Polycurve List_4 (user_func_a45dcf92_ab36_44dd_935e_ad16196f229f)
+  [287] Wing LE                                core.var  <- Any_85 (core.list_element)
+  [606] Wing TE                                core.var  <- Polycurve_17 (polyline)
+  [261] Wing root TE                           core.var  <- Any_87 (translate)
+  [609] Wing root airfoil                      core.var  <- Profile_4 (user_func_80afd43c_ab35_40de_8113_40add0458c2c)
+  [894] Wing trailing edge flat                core.var  = 0.01 length
+  [897] Wing half                              core.var  <- Implicit Body_48 (user_func_c0435aab_4c4a_41bf_822e_ee24222803cd)
+  [619] Wing right                             core.var  <- Any_138 (rotate)
+  [623] WING                                   core.var  <- Implicit Body_4 (user_func_f4c09cb5_b561_47d1_a1a6_6ee9d622b422)
+  [250] Wing kink Y                            core.var  <- result_194 (multiply)
+  [254] Wing kink LE X                         core.var  <- result_197 (add)
+  [256] Wing kink LE                           core.var  <- Point_34 (point)
+  [898] Wing Yehudi chord                      core.var  = 2.96832 length
+  [265] Wing kink TE X                         core.var  <- result_200 (add)
+  [598] Wing kink TE                           core.var  <- Point_35 (point)
+  [267] Wing kink chord                        core.var  <- result_201 (subtract)
+  [603] Wing tip TE                            core.var  <- Any_128 (translate)
+  [613] Wing spine                             core.var  <- Line_12 (line_by_direction)
+
+### 09 - Horizontal Tail
+  [146] HT span                                core.var  = 12.45 length
+  [148] HT root chord                          core.var  = 3.6 length
+  [150] HT tip chord                           core.var  = 1.3 length
+  [152] HT LE sweep                            core.var  = 0.558505 angle
+  [154] HT offset from aft end                 core.var  = 5.2 length
+  [156] HT root Z                              core.var  = 0.65 length
+  [158] HT dihedral                            core.var  = 0.10472 angle
+  [160] HT airfoil                             core.var  = {"string": "0012"}
+  [625] HT taper ratio                         core.var  <- result_127 (divide)
+  [629] HT root LE                             core.var  <- Point_23 (point)
+  [634] HT edges                               core.var  <- Polycurve List_5 (user_func_a45dcf92_ab36_44dd_935e_ad16196f229f)
+  [637] HT LE                                  core.var  <- Any_90 (core.list_element)
+  [640] HT TE                                  core.var  <- Any_91 (core.list_element)
+  [645] HT root TE                             core.var  <- Any_92 (translate)
+  [648] HT root airfoil                        core.var  <- Profile_5 (user_func_80afd43c_ab35_40de_8113_40add0458c2c)
+  [655] HT half                                core.var  <- Implicit Body_43 (sweep_along_two_rails)
+  [658] HT right                               core.var  <- Any_139 (rotate)
+  [662] HORIZONTAL TAIL                        core.var  <- Implicit Body_5 (user_func_f4c09cb5_b561_47d1_a1a6_6ee9d622b422)
+  [652] HT spine                               core.var  <- Line_13 (line_by_direction)
+
+### 10 - Vertical Tail
+  [162] VT height                              core.var  = 5.9 length
+  [164] VT root chord                          core.var  = 5.5 length
+  [166] VT tip chord                           core.var  = 1.8 length
+  [168] VT LE sweep                            core.var  = 0.663225 angle
+  [170] VT offset from aft end                 core.var  = 7.7 length
+  [172] VT root Z                              core.var  = 1.5 length
+  [174] VT airfoil                             core.var  = {"string": "0010"}
+  [665] VT mirrored span                       core.var  <- result_129 (multiply)
+  [667] VT taper ratio                         core.var  <- result_130 (divide)
+  [671] VT root LE                             core.var  <- Point_24 (point)
+  [676] VT edges                               core.var  <- Polycurve List_6 (user_func_a45dcf92_ab36_44dd_935e_ad16196f229f)
+  [679] VT LE                                  core.var  <- Any_95 (core.list_element)
+  [682] VT TE                                  core.var  <- Any_96 (core.list_element)
+  [687] VT root TE                             core.var  <- Any_97 (translate)
+  [690] VT root airfoil                        core.var  <- Profile_6 (user_func_80afd43c_ab35_40de_8113_40add0458c2c)
+  [697] VT half                                core.var  <- Implicit Body_44 (sweep_along_two_rails)
+  [701] VERTICAL TAIL                          core.var  <- Any_99 (rotate)
+  [694] VT spine                               core.var  <- Line_14 (line_by_direction)
+
+### 11 - Fuel Volumes
+  [176] Front spar chord                       core.var  = 0.15
+  [178] Rear spar chord                        core.var  = 0.65
+  [180] Wing skin thickness                    core.var  = 0.005 length
+  [182] Wing tank outer Y                      core.var  = 13 length
+  [703] Minus one                              core.var  = -1
+  [706] Symmetry plane                         core.var  <- Plane_9 (plane_from_normal)
+  [708] Wing skin inner field                  core.var  <- result_154 (add)
+  [710] Outside wing skin field                core.var  <- result_155 (multiply)
+  [711] Outside wing skin (tool)               core.var  <- Outside wing skin field (core.var)
+  [717] Front spar kink point                  core.var  <- Any_101 (translate)
+  [723] Front spar tip point                   core.var  <- Any_102 (translate)
+  [725] Front spar direction                   core.var  <- result_158 (subtract)
+  [728] Fore of front spar (tool)              core.var  <- Plane_10 (plane)
+  [273] Rear spar kink point                   core.var  <- Any_104 (translate)
+  [293] Rear spar tip point                    core.var  <- Any_105 (translate)
+  [295] Rear spar direction                    core.var  <- result_163 (subtract)
+  [731] Aft of rear spar (tool)                core.var  <- Plane_11 (plane)
+  [734] Wing semispan                          core.var  <- result_166 (divide)
+  [741] Wing box length                        core.var  <- result_170 (add)
+  [738] Wing planform reach                    core.var  <- result_169 (add)
+  [745] Wing box center X                      core.var  <- result_172 (add)
+  [747] Wing box height                        core.var  = 3 length
+  [749] Wing tank width                        core.var  <- result_176 (subtract)
+  [759] Wing tank half                         core.var  <- Implicit Body_16 (boolean_subtract)
+  [762] FUEL WING RIGHT                        core.var  <- Any_108 (rotate)
+  [764] FUEL WING LEFT                         core.var  <- Implicit Body_17 (mirror_body)
+  [767] Center tank width                      core.var  <- result_179 (subtract)
+  [778] Center tank half                       core.var  <- Implicit Body_18 (boolean_subtract)
+  [781] Center tank right                      core.var  <- Any_109 (rotate)
+  [783] FUEL CENTER                            core.var  <- Implicit Body_19 (user_func_f4c09cb5_b561_47d1_a1a6_6ee9d622b422)
+
+### 12 - Landing Gear
+  [184] Main gear track                        core.var  = 7.6 length
+  [186] Main tire OD                           core.var  = 1.14 length
+  [188] Main wheel pair width                  core.var  = 1 length
+  [190] Main gear strut length                 core.var  = 2.5 length
+  [192] Main gear retract angle                core.var  = -1.41372 angle
+  [194] Nose gear X                            core.var  = 7 length
+  [196] Nose tire OD                           core.var  = 0.76 length
+  [198] Nose gear retract angle                core.var  = 1.5708 angle
+  [200] Wheel well clearance                   core.var  = 0.1 length
+  [785] Main strut radius                      core.var  = 0.13 length
+  [301] Main trunnion aft of rear spar         core.var  = 0.4 length
+  [304] Main trunnion drop                     core.var  = -0.17 length
+  [787] Nose gear trunnion Z                   core.var  = -1.25 length
+  [789] Nose wheel pair width                  core.var  = 0.5 length
+  [791] Nose strut radius                      core.var  = 0.09 length
+  [276] Main gear half track                   core.var  <- result_204 (divide)
+  [299] Rear spar X at main gear               core.var  <- result_208 (add)
+  [309] Main gear trunnion R                   core.var  <- Any_129 (rotate)
+  [795] Main gear trunnion L                   core.var  <- Point_37 (point)
+  [314] Main axle R (deployed)                 core.var  <- Any_130 (translate)
+  [797] MAIN GEAR DEPLOYED R                   core.var  <- Implicit Body_63 (user_func_fdcc8ae2_1312_45ec_a6b7_4edde457b2b9)
+  [800] MAIN GEAR STOWED R                     core.var  <- Any_133 (rotate)
+  [802] MAIN GEAR DEPLOYED L                   core.var  <- Implicit Body_27 (mirror_body)
+  [804] MAIN GEAR STOWED L                     core.var  <- Implicit Body_28 (mirror_body)
+  [807] Main tire radius                       core.var  <- result_214 (divide)
+  [809] Ground Z                               core.var  <- result_215 (subtract)
+  [814] Ground plane                           core.var  <- Plane_14 (plane_from_normal)
+  [816] Nose gear station                      core.var  <- result_216 (add)
+  [818] Nose gear trunnion height              core.var  <- result_217 (add)
+  [821] Nose gear trunnion                     core.var  <- Point_39 (point)
+  [824] Nose tire radius                       core.var  <- result_218 (divide)
+  [826] Nose axle Z                            core.var  <- result_219 (add)
+  [828] NOSE GEAR DEPLOYED                     core.var  <- Implicit Body_61 (user_func_28e21039_e7cd_4418_9083_d482df2d9cb0)
+  [831] NOSE GEAR STOWED                       core.var  <- Any_136 (rotate)
+  [834] Wheel well clearance x2                core.var  <- result_223 (multiply)
+  [836] MAIN WHEEL WELL                        core.var  <- Box_17 (user_func_edec00af_29ff_4059_a1b3_27e281d22bfe)
+  [838] NOSE WHEEL WELL                        core.var  <- Box_16 (user_func_89d0f3a3_547c_4c6f_9344_ab6ccea0e6e8)
+  [317] Main axle R (stowed)                   core.var  <- Any_137 (rotate)
+
+### 13 - Belly Fairing
+  [202] Junction center X offset               core.var  = -0.8 length
+  [204] Junction full section half length      core.var  = 2.9 length
+  [206] Junction taper half length             core.var  = 7 length
+  [208] Junction half length                   core.var  = 7.2 length
+  [210] Junction center width                  core.var  = 4.25 length
+  [212] Junction end width                     core.var  = 2.4 length
+  [214] Junction center bottom Z               core.var  = -2.45 length
+  [216] Junction end bottom Z                  core.var  = -1.35 length
+  [218] Junction height                        core.var  = 2.25 length
+  [220] Belly fairing blend radius             core.var  = 0.175 length
+  [323] BELLY FAIRING                          core.var  <- Implicit Body_62 (user_func_337a6073_b76a_4290_aefd_08049a797c7b)
+  [240] Junction ramp easing                   core.var  = {"enum": 1}
+  [242] Junction ramp easing direction         core.var  = {"enum": 2}
+  [238] Junction end blend radius              core.var  = 1.1 length
+  [321] Junction trim blend radius             core.var  = 0 length
+  [841] FUSELAGE WITH FAIRING                  core.var  <- Implicit Body_33 (boolean_union)
+  [319] Fairing blend type                     core.var  = {"enum": 4}
+
+### 14 - Visualization
+  [843] OML Viz                                core.var  <- Implicit Body List_24 (core.list)
+  [845] Fuselage Curves Viz                    core.var  <- Curve List_32 (core.list)
+  [850] Fuel Viz                               core.var  <- Implicit Body_41 (boolean_union)
+  [855] Gear Deployed Viz                      core.var  <- Implicit Body_39 (boolean_union)
+  [860] Gear Stowed Viz                        core.var  <- Implicit Body_40 (boolean_union)
+
+### 15 - Windows
+  [1505] Floating Comment_3                     literal:text  = {"string": ""}
+  [1234] Window aft exclusion                   core.var  = 10.5 length
+  [1230] Window forward margin                  core.var  = 0.7 length
+  [1228] Passenger window height                core.var  = 0.52 length
+  [1226] Passenger window width                 core.var  = 0.36 length
+  [1224] Passenger window pitch                 core.var  = 0.75 length
+  [1268] Passenger window tools                 core.var  <- Implicit Body_49 (array_implicit)
+  [1269] WINDOW TOOLS                           core.var  <- Implicit Body_51 (boolean_union)
+  [1270] MAIN BODY                              core.var  <- Implicit Body_52 (boolean_subtract)
+  [1271] WINDOWS                                core.var  <- Implicit Body_53 (boolean_intersect)
+  [1233] First passenger window X               core.var  <- result_224 (add)
+  [1237] Last passenger window limit X          core.var  <- result_225 (subtract)
+  [1246] Passenger window center Z              core.var  <- result_230 (add)
+  [1249] Window tool transverse depth           core.var  <- result_231 (multiply)
+  [1278] Windscreen center Z                    core.var  <- result_234 (add)
+  [1504] Passenger window count per side        core.var  <- Scalar_0 (floor)
+  [1419] Cockpit side-view silhouette           core.var  <- Profile_7 (profile_from_points)
+  [1475] Cockpit glazing tools                  core.var  <- Implicit Body_59 (boolean_subtract)
+  [1437] Cockpit pillar 1 center                core.var  <- Point_48 (point)
+  [1455] Cockpit pillar 2 center                core.var  <- Point_49 (point)
+  [1482] Cockpit glazing band                   core.var  <- Implicit Body_60 (extrude)
+  [1608] Pillar surface L                       core.var  <- Closest point properties_0 (closest_point_on_implicit)
+  [1611] Pillar across L                        core.var  <- result_268 (cross_product)
+  [1613] Pillar upright L                       core.var  <- result_269 (cross_product)
+  [1616] Pillar axis L1                         core.var  <- result_270 (multiply)
+  [1619] Pillar axis L2                         core.var  <- result_271 (multiply)
+  [1622] Pillar axis L3                         core.var  <- result_272 (multiply)
+  [1625] Pillar diagonal L                      core.var  <- result_274 (add)
+  [1634] Aligned pillar tool L                  core.var  <- Box_14 (skewed_box)
+  [1652] Pillar surface R                       core.var  <- Closest point properties_1 (closest_point_on_implicit)
+  [1655] Pillar across R                        core.var  <- result_282 (cross_product)
+  [1657] Pillar upright R                       core.var  <- result_283 (cross_product)
+  [1660] Pillar axis R1                         core.var  <- result_284 (multiply)
+  [1663] Pillar axis R2                         core.var  <- result_285 (multiply)
+  [1666] Pillar axis R3                         core.var  <- result_286 (multiply)
+  [1669] Pillar diagonal R                      core.var  <- result_288 (add)
+  [1678] Aligned pillar tool R                  core.var  <- Box_15 (skewed_box)

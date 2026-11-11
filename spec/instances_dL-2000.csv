@@ -1,0 +1,211 @@
+id,family,subsystem,x,y,z,param
+FR01,frame,fuselage_structure,1000.0,0,0,
+FR02,frame,fuselage_structure,1533.0,0,0,
+FR03,frame,fuselage_structure,2066.0,0,0,
+FR04,frame,fuselage_structure,2599.0,0,0,
+FR05,frame,fuselage_structure,3132.0,0,0,
+FR06,frame,fuselage_structure,3665.0,0,0,
+FR07,frame,fuselage_structure,4198.0,0,0,
+FR08,frame,fuselage_structure,4731.0,0,0,
+FR09,frame,fuselage_structure,5264.0,0,0,
+FR10,frame,fuselage_structure,5797.0,0,0,
+FR11,frame,fuselage_structure,6330.0,0,0,
+FR12,frame,fuselage_structure,6863.0,0,0,
+FR13,frame,fuselage_structure,7396.0,0,0,
+FR14,frame,fuselage_structure,7929.0,0,0,
+FR15,frame,fuselage_structure,8462.0,0,0,
+FR16,frame,fuselage_structure,8995.0,0,0,
+FR17,frame,fuselage_structure,9528.0,0,0,
+FR18,frame,fuselage_structure,10061.0,0,0,
+FR19,frame,fuselage_structure,10594.0,0,0,
+FR20,frame,fuselage_structure,11127.0,0,0,
+FR21,frame,fuselage_structure,11660.0,0,0,
+FR22,frame,fuselage_structure,12193.0,0,0,
+FR23,frame,fuselage_structure,12726.0,0,0,
+FR24,frame,fuselage_structure,13259.0,0,0,
+FR25,frame,fuselage_structure,13792.0,0,0,
+FR26,frame,fuselage_structure,14325.0,0,0,
+FR27,frame,fuselage_structure,14858.0,0,0,
+FR28,frame,fuselage_structure,15391.0,0,0,
+FR29,frame,fuselage_structure,15924.0,0,0,
+FR30,frame,fuselage_structure,16457.0,0,0,
+FR31,frame,fuselage_structure,16990.0,0,0,
+FR32,frame,fuselage_structure,17523.0,0,0,
+FR33,frame,fuselage_structure,18056.0,0,0,
+FR34,frame,fuselage_structure,18589.0,0,0,
+FR35,frame,fuselage_structure,19122.0,0,0,
+FR36,frame,fuselage_structure,19655.0,0,0,
+FR37,frame,fuselage_structure,20188.0,0,0,
+FR38,frame,fuselage_structure,20721.0,0,0,
+FR39,frame,fuselage_structure,21254.0,0,0,
+FR40,frame,fuselage_structure,21787.0,0,0,
+FR41,frame,fuselage_structure,22320.0,0,0,
+FR42,frame,fuselage_structure,22853.0,0,0,
+FR43,frame,fuselage_structure,23386.0,0,0,
+FR44,frame,fuselage_structure,23919.0,0,0,
+FR45,frame,fuselage_structure,24452.0,0,0,
+FR46,frame,fuselage_structure,24985.0,0,0,
+FR47,frame,fuselage_structure,25518.0,0,0,
+FR48,frame,fuselage_structure,26051.0,0,0,
+FR49,frame,fuselage_structure,26584.0,0,0,
+FR50,frame,fuselage_structure,27117.0,0,0,
+FR51,frame,fuselage_structure,27650.0,0,0,
+FR52,frame,fuselage_structure,28183.0,0,0,
+FR53,frame,fuselage_structure,28716.0,0,0,
+FR54,frame,fuselage_structure,29249.0,0,0,
+FR55,frame,fuselage_structure,29782.0,0,0,
+FR56,frame,fuselage_structure,30315.0,0,0,
+FR57,frame,fuselage_structure,30848.0,0,0,
+FR58,frame,fuselage_structure,31381.0,0,0,
+FR59,frame,fuselage_structure,31914.0,0,0,
+FR60,frame,fuselage_structure,32447.0,0,0,
+FR61,frame,fuselage_structure,32980.0,0,0,
+FR62,frame,fuselage_structure,33513.0,0,0,
+FR63,frame,fuselage_structure,34046.0,0,0,
+FR64,frame,fuselage_structure,34579.0,0,0,
+FB05,floor_beam,fuselage_structure,3132.0,0,-600.0,frame=FR05
+FB06,floor_beam,fuselage_structure,3665.0,0,-600.0,frame=FR06
+FB07,floor_beam,fuselage_structure,4198.0,0,-600.0,frame=FR07
+FB08,floor_beam,fuselage_structure,4731.0,0,-600.0,frame=FR08
+FB09,floor_beam,fuselage_structure,5264.0,0,-600.0,frame=FR09
+FB10,floor_beam,fuselage_structure,5797.0,0,-600.0,frame=FR10
+FB11,floor_beam,fuselage_structure,6330.0,0,-600.0,frame=FR11
+FB12,floor_beam,fuselage_structure,6863.0,0,-600.0,frame=FR12
+FB13,floor_beam,fuselage_structure,7396.0,0,-600.0,frame=FR13
+FB14,floor_beam,fuselage_structure,7929.0,0,-600.0,frame=FR14
+FB15,floor_beam,fuselage_structure,8462.0,0,-600.0,frame=FR15
+FB16,floor_beam,fuselage_structure,8995.0,0,-600.0,frame=FR16
+FB17,floor_beam,fuselage_structure,9528.0,0,-600.0,frame=FR17
+FB18,floor_beam,fuselage_structure,10061.0,0,-600.0,frame=FR18
+FB19,floor_beam,fuselage_structure,10594.0,0,-600.0,frame=FR19
+FB20,floor_beam,fuselage_structure,11127.0,0,-600.0,frame=FR20
+FB21,floor_beam,fuselage_structure,11660.0,0,-600.0,frame=FR21
+FB22,floor_beam,fuselage_structure,12193.0,0,-600.0,frame=FR22
+FB23,floor_beam,fuselage_structure,12726.0,0,-600.0,frame=FR23
+FB24,floor_beam,fuselage_structure,13259.0,0,-600.0,frame=FR24
+FB25,floor_beam,fuselage_structure,13792.0,0,-600.0,frame=FR25
+FB26,floor_beam,fuselage_structure,14325.0,0,-600.0,frame=FR26
+FB27,floor_beam,fuselage_structure,14858.0,0,-600.0,frame=FR27
+FB28,floor_beam,fuselage_structure,15391.0,0,-600.0,frame=FR28
+FB29,floor_beam,fuselage_structure,15924.0,0,-600.0,frame=FR29
+FB30,floor_beam,fuselage_structure,16457.0,0,-600.0,frame=FR30
+FB31,floor_beam,fuselage_structure,16990.0,0,-600.0,frame=FR31
+FB32,floor_beam,fuselage_structure,17523.0,0,-600.0,frame=FR32
+FB33,floor_beam,fuselage_structure,18056.0,0,-600.0,frame=FR33
+FB34,floor_beam,fuselage_structure,18589.0,0,-600.0,frame=FR34
+FB35,floor_beam,fuselage_structure,19122.0,0,-600.0,frame=FR35
+FB36,floor_beam,fuselage_structure,19655.0,0,-600.0,frame=FR36
+FB37,floor_beam,fuselage_structure,20188.0,0,-600.0,frame=FR37
+FB38,floor_beam,fuselage_structure,20721.0,0,-600.0,frame=FR38
+FB39,floor_beam,fuselage_structure,21254.0,0,-600.0,frame=FR39
+FB40,floor_beam,fuselage_structure,21787.0,0,-600.0,frame=FR40
+FB41,floor_beam,fuselage_structure,22320.0,0,-600.0,frame=FR41
+FB42,floor_beam,fuselage_structure,22853.0,0,-600.0,frame=FR42
+FB43,floor_beam,fuselage_structure,23386.0,0,-600.0,frame=FR43
+FB44,floor_beam,fuselage_structure,23919.0,0,-600.0,frame=FR44
+FB45,floor_beam,fuselage_structure,24452.0,0,-600.0,frame=FR45
+FB46,floor_beam,fuselage_structure,24985.0,0,-600.0,frame=FR46
+FB47,floor_beam,fuselage_structure,25518.0,0,-600.0,frame=FR47
+FB48,floor_beam,fuselage_structure,26051.0,0,-600.0,frame=FR48
+FB49,floor_beam,fuselage_structure,26584.0,0,-600.0,frame=FR49
+FB50,floor_beam,fuselage_structure,27117.0,0,-600.0,frame=FR50
+FB51,floor_beam,fuselage_structure,27650.0,0,-600.0,frame=FR51
+FB52,floor_beam,fuselage_structure,28183.0,0,-600.0,frame=FR52
+FB53,floor_beam,fuselage_structure,28716.0,0,-600.0,frame=FR53
+STR01,stringer,fuselage_structure,2500.0,155.0,1968.9,angle=4.5;x1=31000
+STR02,stringer,fuselage_structure,2500.0,461.1,1920.4,angle=13.5;x1=31000
+STR03,stringer,fuselage_structure,2500.0,755.8,1824.7,angle=22.5;x1=31000
+STR04,stringer,fuselage_structure,2500.0,1031.9,1684.0,angle=31.5;x1=31000
+STR05,stringer,fuselage_structure,2500.0,1282.7,1501.8,angle=40.5;x1=31000
+STR06,stringer,fuselage_structure,2500.0,1501.8,1282.7,angle=49.5;x1=31000
+STR07,stringer,fuselage_structure,2500.0,1684.0,1031.9,angle=58.5;x1=31000
+STR08,stringer,fuselage_structure,2500.0,1824.7,755.8,angle=67.5;x1=31000
+STR09,stringer,fuselage_structure,2500.0,1920.4,461.1,angle=76.5;x1=31000
+STR10,stringer,fuselage_structure,2500.0,1968.9,155.0,angle=85.5;x1=31000
+STR11,stringer,fuselage_structure,2500.0,1968.9,-155.0,angle=94.5;x1=31000
+STR12,stringer,fuselage_structure,2500.0,1920.4,-461.1,angle=103.5;x1=31000
+STR13,stringer,fuselage_structure,2500.0,1824.7,-755.8,angle=112.5;x1=31000
+STR14,stringer,fuselage_structure,2500.0,1684.0,-1031.9,angle=121.5;x1=31000
+STR15,stringer,fuselage_structure,2500.0,1501.8,-1282.7,angle=130.5;x1=31000
+STR16,stringer,fuselage_structure,2500.0,1282.7,-1501.8,angle=139.5;x1=31000
+STR17,stringer,fuselage_structure,2500.0,1031.9,-1684.0,angle=148.5;x1=31000
+STR18,stringer,fuselage_structure,2500.0,755.8,-1824.7,angle=157.5;x1=31000
+STR19,stringer,fuselage_structure,2500.0,461.1,-1920.4,angle=166.5;x1=31000
+STR20,stringer,fuselage_structure,2500.0,155.0,-1968.9,angle=175.5;x1=31000
+STR21,stringer,fuselage_structure,2500.0,-155.0,-1968.9,angle=184.5;x1=31000
+STR22,stringer,fuselage_structure,2500.0,-461.1,-1920.4,angle=193.5;x1=31000
+STR23,stringer,fuselage_structure,2500.0,-755.8,-1824.7,angle=202.5;x1=31000
+STR24,stringer,fuselage_structure,2500.0,-1031.9,-1684.0,angle=211.5;x1=31000
+STR25,stringer,fuselage_structure,2500.0,-1282.7,-1501.8,angle=220.5;x1=31000
+STR26,stringer,fuselage_structure,2500.0,-1501.8,-1282.7,angle=229.5;x1=31000
+STR27,stringer,fuselage_structure,2500.0,-1684.0,-1031.9,angle=238.5;x1=31000
+STR28,stringer,fuselage_structure,2500.0,-1824.7,-755.8,angle=247.5;x1=31000
+STR29,stringer,fuselage_structure,2500.0,-1920.4,-461.1,angle=256.5;x1=31000
+STR30,stringer,fuselage_structure,2500.0,-1968.9,-155.0,angle=265.5;x1=31000
+STR31,stringer,fuselage_structure,2500.0,-1968.9,155.0,angle=274.5;x1=31000
+STR32,stringer,fuselage_structure,2500.0,-1920.4,461.1,angle=283.5;x1=31000
+STR33,stringer,fuselage_structure,2500.0,-1824.7,755.8,angle=292.5;x1=31000
+STR34,stringer,fuselage_structure,2500.0,-1684.0,1031.9,angle=301.5;x1=31000
+STR35,stringer,fuselage_structure,2500.0,-1501.8,1282.7,angle=310.5;x1=31000
+STR36,stringer,fuselage_structure,2500.0,-1282.7,1501.8,angle=319.5;x1=31000
+STR37,stringer,fuselage_structure,2500.0,-1031.9,1684.0,angle=328.5;x1=31000
+STR38,stringer,fuselage_structure,2500.0,-755.8,1824.7,angle=337.5;x1=31000
+STR39,stringer,fuselage_structure,2500.0,-461.1,1920.4,angle=346.5;x1=31000
+STR40,stringer,fuselage_structure,2500.0,-155.0,1968.9,angle=355.5;x1=31000
+BHD-FWD,bulkhead,fuselage_structure,1800.0,0,0,
+BHD-AFT,bulkhead,fuselage_structure,29000.0,0,0,
+FS-R,spar,wing_structure,13500.0,1975.0,0,chord_frac=0.15
+RS-R,spar,wing_structure,13500.0,1975.0,0,chord_frac=0.65
+RIB01-R,rib,wing_structure,13500.0,1975.0,0,local y before dihedral
+RIB02-R,rib,wing_structure,13500.0,2575.0,0,local y before dihedral
+RIB03-R,rib,wing_structure,13500.0,3175.0,0,local y before dihedral
+RIB04-R,rib,wing_structure,13500.0,3775.0,0,local y before dihedral
+RIB05-R,rib,wing_structure,13500.0,4375.0,0,local y before dihedral
+RIB06-R,rib,wing_structure,13500.0,4975.0,0,local y before dihedral
+RIB07-R,rib,wing_structure,13500.0,5575.0,0,local y before dihedral
+RIB08-R,rib,wing_structure,13500.0,6175.0,0,local y before dihedral
+RIB09-R,rib,wing_structure,13500.0,6775.0,0,local y before dihedral
+RIB10-R,rib,wing_structure,13500.0,7375.0,0,local y before dihedral
+RIB11-R,rib,wing_structure,13500.0,7975.0,0,local y before dihedral
+RIB12-R,rib,wing_structure,13500.0,8575.0,0,local y before dihedral
+RIB13-R,rib,wing_structure,13500.0,9175.0,0,local y before dihedral
+RIB14-R,rib,wing_structure,13500.0,9775.0,0,local y before dihedral
+RIB15-R,rib,wing_structure,13500.0,10375.0,0,local y before dihedral
+RIB16-R,rib,wing_structure,13500.0,10975.0,0,local y before dihedral
+RIB17-R,rib,wing_structure,13500.0,11575.0,0,local y before dihedral
+RIB18-R,rib,wing_structure,13500.0,12175.0,0,local y before dihedral
+RIB19-R,rib,wing_structure,13500.0,12775.0,0,local y before dihedral
+RIB20-R,rib,wing_structure,13500.0,13375.0,0,local y before dihedral
+RIB21-R,rib,wing_structure,13500.0,13975.0,0,local y before dihedral
+RIB22-R,rib,wing_structure,13500.0,14575.0,0,local y before dihedral
+RIB23-R,rib,wing_structure,13500.0,15175.0,0,local y before dihedral
+RIB24-R,rib,wing_structure,13500.0,15775.0,0,local y before dihedral
+RIB25-R,rib,wing_structure,13500.0,16375.0,0,local y before dihedral
+FS-L,spar,wing_structure,13500.0,-1975.0,0,chord_frac=0.15
+RS-L,spar,wing_structure,13500.0,-1975.0,0,chord_frac=0.65
+RIB01-L,rib,wing_structure,13500.0,-1975.0,0,local y before dihedral
+RIB02-L,rib,wing_structure,13500.0,-2575.0,0,local y before dihedral
+RIB03-L,rib,wing_structure,13500.0,-3175.0,0,local y before dihedral
+RIB04-L,rib,wing_structure,13500.0,-3775.0,0,local y before dihedral
+RIB05-L,rib,wing_structure,13500.0,-4375.0,0,local y before dihedral
+RIB06-L,rib,wing_structure,13500.0,-4975.0,0,local y before dihedral
+RIB07-L,rib,wing_structure,13500.0,-5575.0,0,local y before dihedral
+RIB08-L,rib,wing_structure,13500.0,-6175.0,0,local y before dihedral
+RIB09-L,rib,wing_structure,13500.0,-6775.0,0,local y before dihedral
+RIB10-L,rib,wing_structure,13500.0,-7375.0,0,local y before dihedral
+RIB11-L,rib,wing_structure,13500.0,-7975.0,0,local y before dihedral
+RIB12-L,rib,wing_structure,13500.0,-8575.0,0,local y before dihedral
+RIB13-L,rib,wing_structure,13500.0,-9175.0,0,local y before dihedral
+RIB14-L,rib,wing_structure,13500.0,-9775.0,0,local y before dihedral
+RIB15-L,rib,wing_structure,13500.0,-10375.0,0,local y before dihedral
+RIB16-L,rib,wing_structure,13500.0,-10975.0,0,local y before dihedral
+RIB17-L,rib,wing_structure,13500.0,-11575.0,0,local y before dihedral
+RIB18-L,rib,wing_structure,13500.0,-12175.0,0,local y before dihedral
+RIB19-L,rib,wing_structure,13500.0,-12775.0,0,local y before dihedral
+RIB20-L,rib,wing_structure,13500.0,-13375.0,0,local y before dihedral
+RIB21-L,rib,wing_structure,13500.0,-13975.0,0,local y before dihedral
+RIB22-L,rib,wing_structure,13500.0,-14575.0,0,local y before dihedral
+RIB23-L,rib,wing_structure,13500.0,-15175.0,0,local y before dihedral
+RIB24-L,rib,wing_structure,13500.0,-15775.0,0,local y before dihedral
+RIB25-L,rib,wing_structure,13500.0,-16375.0,0,local y before dihedral
+CWB,center_wing_box,wing_structure,13500.0,0,0,"between spars, |y| <= R"

@@ -1,0 +1,20 @@
+# regenerable data: sampled nTop fields, live exports, route cache, render meshes (~150 MB)
+harness/fields/
+harness/live/
+anim/fields/
+anim/fields_L39500/
+anim/*.npz
+anim/routes_L*.json
+
+# scratch and probe outputs
+console/*_out.json
+console/build_log.json
+console/open_tests*.json
+console/stretch_out.json
+harness/route_run.log
+harness/routes_v1.json
+harness/view_spec_?.json
+harness/router3d_superseded.py.txt
+*.ntop.bak
+__pycache__/
+*.pyc

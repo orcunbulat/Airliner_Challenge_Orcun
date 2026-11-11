@@ -1,0 +1,429 @@
+clamp_id,route,system,x_mm,y_mm,z_mm,nearest_frame,frame_offset_mm,bundle_or_tube_od_mm
+EFCS-1-C001,EFCS-1,side 1 flight controls (route 7M with 1M),4997.0,-1220.0,-950.0,FR08,266.0,25.0
+EFCS-1-C002,EFCS-1,side 1 flight controls (route 7M with 1M),5265.5,-1521.6,-948.6,FR09,1.5,25.0
+EFCS-1-C003,EFCS-1,side 1 flight controls (route 7M with 1M),5805.3,-1524.8,-945.7,FR10,8.3,25.0
+EFCS-1-C004,EFCS-1,side 1 flight controls (route 7M with 1M),6335.1,-1527.9,-942.8,FR11,5.1,25.0
+EFCS-1-C005,EFCS-1,side 1 flight controls (route 7M with 1M),6864.9,-1531.0,-940.0,FR12,1.9,25.0
+EFCS-1-C006,EFCS-1,side 1 flight controls (route 7M with 1M),7404.6,-1534.2,-937.1,FR13,8.6,25.0
+EFCS-1-C007,EFCS-1,side 1 flight controls (route 7M with 1M),7934.4,-1537.4,-934.2,FR14,5.4,25.0
+EFCS-1-C008,EFCS-1,side 1 flight controls (route 7M with 1M),8464.2,-1540.5,-931.4,FR15,2.2,25.0
+EFCS-1-C009,EFCS-1,side 1 flight controls (route 7M with 1M),9004.0,-1543.7,-928.5,FR16,9.0,25.0
+EFCS-1-C010,EFCS-1,side 1 flight controls (route 7M with 1M),9533.8,-1546.8,-925.6,FR17,5.8,25.0
+EFCS-1-C011,EFCS-1,side 1 flight controls (route 7M with 1M),10063.5,-1550.0,-922.8,FR18,2.5,25.0
+EFCS-1-C012,EFCS-1,side 1 flight controls (route 7M with 1M),10603.3,-1553.1,-919.9,FR19,9.3,25.0
+EFCS-1-C013,EFCS-1,side 1 flight controls (route 7M with 1M),11133.1,-1556.3,-917.0,FR20,6.1,25.0
+EFCS-1-C014,EFCS-1,side 1 flight controls (route 7M with 1M),11662.9,-1559.4,-914.2,FR21,2.9,25.0
+EFCS-1-C015,EFCS-1,side 1 flight controls (route 7M with 1M),12202.7,-1562.6,-911.3,FR22,9.7,25.0
+EFCS-1-C016,EFCS-1,side 1 flight controls (route 7M with 1M),12732.4,-1565.7,-908.4,FR23,6.4,25.0
+EFCS-1-C017,EFCS-1,side 1 flight controls (route 7M with 1M),13262.2,-1568.9,-905.6,FR24,3.2,25.0
+EFCS-1-C018,EFCS-1,side 1 flight controls (route 7M with 1M),13792.0,-1572.0,-902.7,FR25,0.0,25.0
+EFCS-1-C019,EFCS-1,side 1 flight controls (route 7M with 1M),14326.9,-1613.5,-861.5,FR26,1.9,25.0
+EFCS-1-C020,EFCS-1,side 1 flight controls (route 7M with 1M),14800.1,-1724.9,-543.4,FR27,-57.9,25.0
+EFCS-1-C021,EFCS-1,side 1 flight controls (route 7M with 1M),14865.4,-1724.5,-526.7,FR27,7.4,25.0
+EFCS-1-C022,EFCS-1,side 1 flight controls (route 7M with 1M),15393.9,-1718.6,-525.0,FR28,2.9,25.0
+EFCS-1-C023,EFCS-1,side 1 flight controls (route 7M with 1M),15933.4,-1712.5,-525.0,FR29,9.4,25.0
+EFCS-1-C024,EFCS-1,side 1 flight controls (route 7M with 1M),16463.0,-1706.6,-525.0,FR30,6.0,25.0
+EFCS-1-C025,EFCS-1,side 1 flight controls (route 7M with 1M),16992.6,-1700.6,-525.0,FR31,2.6,25.0
+EFCS-1-C026,EFCS-1,side 1 flight controls (route 7M with 1M),17532.1,-1694.6,-525.0,FR32,9.1,25.0
+EFCS-1-C027,EFCS-1,side 1 flight controls (route 7M with 1M),18061.7,-1688.6,-525.0,FR33,5.7,25.0
+EFCS-1-C028,EFCS-1,side 1 flight controls (route 7M with 1M),18591.3,-1682.7,-525.0,FR34,2.3,25.0
+EFCS-1-C029,EFCS-1,side 1 flight controls (route 7M with 1M),19130.9,-1676.6,-525.0,FR35,8.9,25.0
+EFCS-1-C030,EFCS-1,side 1 flight controls (route 7M with 1M),19660.4,-1670.7,-525.0,FR36,5.4,25.0
+EFCS-1-C031,EFCS-1,side 1 flight controls (route 7M with 1M),20190.0,-1664.7,-525.0,FR37,2.0,25.0
+EFCS-1-C032,EFCS-1,side 1 flight controls (route 7M with 1M),20729.6,-1658.7,-525.0,FR38,8.6,25.0
+EFCS-1-C033,EFCS-1,side 1 flight controls (route 7M with 1M),21259.1,-1652.7,-525.0,FR39,5.1,25.0
+EFCS-1-C034,EFCS-1,side 1 flight controls (route 7M with 1M),21788.7,-1646.8,-525.0,FR40,1.7,25.0
+EFCS-1-C035,EFCS-1,side 1 flight controls (route 7M with 1M),22328.3,-1640.7,-525.0,FR41,8.3,25.0
+EFCS-1-C036,EFCS-1,side 1 flight controls (route 7M with 1M),22857.9,-1634.7,-525.0,FR42,4.9,25.0
+EFCS-1-C037,EFCS-1,side 1 flight controls (route 7M with 1M),23387.4,-1628.8,-525.0,FR43,1.4,25.0
+EFCS-1-C038,EFCS-1,side 1 flight controls (route 7M with 1M),23927.0,-1622.7,-525.0,FR44,8.0,25.0
+EFCS-1-C039,EFCS-1,side 1 flight controls (route 7M with 1M),24456.6,-1616.8,-525.0,FR45,4.6,25.0
+EFCS-1-C040,EFCS-1,side 1 flight controls (route 7M with 1M),24986.2,-1610.8,-525.0,FR46,1.2,25.0
+EFCS-1-C041,EFCS-1,side 1 flight controls (route 7M with 1M),25525.7,-1604.8,-525.0,FR47,7.7,25.0
+EFCS-1-C042,EFCS-1,side 1 flight controls (route 7M with 1M),26055.3,-1598.8,-525.0,FR48,4.3,25.0
+EFCS-1-C043,EFCS-1,side 1 flight controls (route 7M with 1M),26584.9,-1592.9,-525.0,FR49,0.9,25.0
+EFCS-1-C044,EFCS-1,side 1 flight controls (route 7M with 1M),27124.4,-1586.8,-525.0,FR50,7.4,25.0
+EFCS-1-C045,EFCS-1,side 1 flight controls (route 7M with 1M),27654.0,-1580.9,-525.0,FR51,4.0,25.0
+EFCS-1-C046,EFCS-1,side 1 flight controls (route 7M with 1M),28184.7,-1575.0,-525.0,FR52,1.7,25.0
+EFCS-1-C047,EFCS-1,side 1 flight controls (route 7M with 1M),28725.5,-1486.9,-436.9,FR53,9.5,25.0
+EFCS-1-C048,EFCS-1,side 1 flight controls (route 7M with 1M),29256.8,-1388.6,-338.6,FR54,7.8,25.0
+EFCS-1-C049,EFCS-1,side 1 flight controls (route 7M with 1M),29788.0,-1290.2,-240.2,FR55,6.0,25.0
+EFCS-1-C050,EFCS-1,side 1 flight controls (route 7M with 1M),30315.9,-1156.4,-106.4,FR56,0.9,25.0
+EFCS-1-C051,EFCS-1,side 1 flight controls (route 7M with 1M),30658.0,-800.3,249.7,FR57,-190.0,25.0
+EFCS-1-C052,EFCS-1,side 1 flight controls (route 7M with 1M),30852.7,-625.7,424.3,FR57,4.7,25.0
+EFCS-1-C053,EFCS-1,side 1 flight controls (route 7M with 1M),31384.8,-554.7,495.3,FR58,3.8,25.0
+EFCS-1-C054,EFCS-1,side 1 flight controls (route 7M with 1M),31915.0,-452.3,597.7,FR59,1.0,25.0
+EFCS-1-C055,EFCS-1,side 1 flight controls (route 7M with 1M),32454.8,-348.0,702.0,FR60,7.8,25.0
+EFCS-1-C056,EFCS-1,side 1 flight controls (route 7M with 1M),32985.0,-245.6,804.4,FR61,5.0,25.0
+EFCS-1-C057,EFCS-1,side 1 flight controls (route 7M with 1M),33513.5,-150.0,900.0,FR62,0.5,25.0
+EFCS-1-C058,EFCS-1,side 1 flight controls (route 7M with 1M),33780.0,-150.0,900.0,FR63,-266.0,25.0
+WING-1-C001,WING-1,side 1 wing harness to slat actuator,5530.0,-1220.0,-1050.0,FR09,266.0,20.0
+WING-1-C002,WING-1,side 1 wing harness to slat actuator,5800.4,-1519.3,-1050.0,FR10,3.4,20.0
+WING-1-C003,WING-1,side 1 wing harness to slat actuator,6339.8,-1518.1,-1050.0,FR11,9.8,20.0
+WING-1-C004,WING-1,side 1 wing harness to slat actuator,6869.2,-1516.8,-1050.0,FR12,6.2,20.0
+WING-1-C005,WING-1,side 1 wing harness to slat actuator,7398.6,-1515.5,-1050.0,FR13,2.6,20.0
+WING-1-C006,WING-1,side 1 wing harness to slat actuator,7938.0,-1514.2,-1050.0,FR14,9.0,20.0
+WING-1-C007,WING-1,side 1 wing harness to slat actuator,8467.4,-1512.9,-1050.0,FR15,5.4,20.0
+WING-1-C008,WING-1,side 1 wing harness to slat actuator,8996.8,-1511.7,-1050.0,FR16,1.8,20.0
+WING-1-C009,WING-1,side 1 wing harness to slat actuator,9536.2,-1510.4,-1050.0,FR17,8.2,20.0
+WING-1-C010,WING-1,side 1 wing harness to slat actuator,10065.6,-1509.1,-1050.0,FR18,4.6,20.0
+WING-1-C011,WING-1,side 1 wing harness to slat actuator,10595.0,-1507.8,-1050.0,FR19,1.0,20.0
+WING-1-C012,WING-1,side 1 wing harness to slat actuator,11134.4,-1506.5,-1050.0,FR20,7.4,20.0
+WING-1-C013,WING-1,side 1 wing harness to slat actuator,11663.8,-1505.3,-1050.0,FR21,3.8,20.0
+WING-1-C014,WING-1,side 1 wing harness to slat actuator,12193.2,-1504.0,-1050.0,FR22,0.2,20.0
+WING-1-C015,WING-1,side 1 wing harness to slat actuator,12732.5,-1502.7,-1050.0,FR23,6.5,20.0
+WING-1-C016,WING-1,side 1 wing harness to slat actuator,13261.9,-1501.4,-1050.0,FR24,2.9,20.0
+WING-1-C017,WING-1,side 1 wing harness to slat actuator,13801.3,-1500.1,-1050.0,FR25,9.3,20.0
+WING-1-C018,WING-1,side 1 wing harness to slat actuator,14327.9,-1466.8,-1061.0,FR26,2.9,20.0
+WING-1-C019,WING-1,side 1 wing harness to slat actuator,14657.6,-1907.8,-1186.2,FR27,-200.4,20.0
+WING-1-C020,WING-1,side 1 wing harness to slat actuator,14862.3,-2317.8,-1150.0,FR27,4.3,20.0
+WING-1-C021,WING-1,side 1 wing harness to slat actuator,15133.8,-2861.5,-1102.0,FR28,-257.2,20.0
+WING-1-C022,WING-1,side 1 wing harness to slat actuator,15392.0,-3378.4,-1056.4,FR28,1.0,20.0
+WING-1-C023,WING-1,side 1 wing harness to slat actuator,15663.6,-3922.0,-1008.4,FR29,-260.4,20.0
+WING-1-C024,WING-1,side 1 wing harness to slat actuator,15926.2,-4447.9,-962.0,FR29,2.2,20.0
+WING-1-C025,WING-1,side 1 wing harness to slat actuator,16197.7,-4991.5,-914.0,FR30,-259.3,20.0
+WING-1-C026,WING-1,side 1 wing harness to slat actuator,16460.4,-5517.4,-867.6,FR30,3.4,20.0
+WING-1-C027,WING-1,side 1 wing harness to slat actuator,16731.9,-6061.0,-819.7,FR31,-258.1,20.0
+WING-1-C028,WING-1,side 1 wing harness to slat actuator,16990.1,-6578.0,-774.0,FR31,0.1,20.0
+WING-1-C029,WING-1,side 1 wing harness to slat actuator,17261.6,-7121.6,-726.1,FR32,-261.4,20.0
+WING-1-C030,WING-1,side 1 wing harness to slat actuator,17524.2,-7647.5,-679.7,FR32,1.2,20.0
+WING-1-C031,WING-1,side 1 wing harness to slat actuator,17795.8,-8191.1,-631.7,FR33,-260.2,20.0
+WING-1-C032,WING-1,side 1 wing harness to slat actuator,18061.3,-8636.0,-592.9,FR33,5.3,20.0
+WING-1-C033,WING-1,side 1 wing harness to slat actuator,18432.9,-9098.2,-553.8,FR34,-156.1,20.0
+WING-1-C034,WING-1,side 1 wing harness to slat actuator,18454.6,-9142.3,-550.0,FR34,-134.4,20.0
+FEEDER-1-C001,FEEDER-1,generator 1 power feeder (P route),16681.5,-5664.0,-854.3,FR30,224.5,30.0
+FEEDER-1-C002,FEEDER-1,generator 1 power feeder (P route),16478.0,-5104.5,-912.5,FR30,21.0,30.0
+FEEDER-1-C003,FEEDER-1,generator 1 power feeder (P route),16455.9,-5059.9,-916.3,FR30,-1.1,30.0
+FEEDER-1-C004,FEEDER-1,generator 1 power feeder (P route),16186.7,-4515.7,-963.0,FR29,262.7,30.0
+FEEDER-1-C005,FEEDER-1,generator 1 power feeder (P route),15921.8,-3980.3,-1008.9,FR29,-2.2,30.0
+FEEDER-1-C006,FEEDER-1,generator 1 power feeder (P route),15921.8,-3980.3,-1008.9,FR29,-2.2,30.0
+FEEDER-1-C007,FEEDER-1,generator 1 power feeder (P route),15652.5,-3436.1,-1055.7,FR28,261.5,30.0
+FEEDER-1-C008,FEEDER-1,generator 1 power feeder (P route),15387.7,-2900.7,-1101.6,FR28,-3.3,30.0
+FEEDER-1-C009,FEEDER-1,generator 1 power feeder (P route),15387.7,-2900.7,-1101.6,FR28,-3.3,30.0
+FEEDER-1-C010,FEEDER-1,generator 1 power feeder (P route),15118.4,-2356.5,-1148.3,FR27,260.4,30.0
+FEEDER-1-C011,FEEDER-1,generator 1 power feeder (P route),14857.9,-1830.1,-1193.5,FR27,-0.1,30.0
+FEEDER-1-C012,FEEDER-1,generator 1 power feeder (P route),14468.7,-1436.2,-1099.8,FR26,143.7,30.0
+FEEDER-1-C013,FEEDER-1,generator 1 power feeder (P route),14321.0,-1425.0,-1125.0,FR26,-4.0,30.0
+FEEDER-1-C014,FEEDER-1,generator 1 power feeder (P route),13791.4,-1425.0,-1125.0,FR25,-0.6,30.0
+FEEDER-1-C015,FEEDER-1,generator 1 power feeder (P route),13251.8,-1425.0,-1125.0,FR24,-7.2,30.0
+FEEDER-1-C016,FEEDER-1,generator 1 power feeder (P route),12722.2,-1425.0,-1125.0,FR23,-3.8,30.0
+FEEDER-1-C017,FEEDER-1,generator 1 power feeder (P route),12192.6,-1425.0,-1125.0,FR22,-0.4,30.0
+FEEDER-1-C018,FEEDER-1,generator 1 power feeder (P route),11653.0,-1425.0,-1125.0,FR21,-7.0,30.0
+FEEDER-1-C019,FEEDER-1,generator 1 power feeder (P route),11123.4,-1425.0,-1125.0,FR20,-3.6,30.0
+FEEDER-1-C020,FEEDER-1,generator 1 power feeder (P route),10593.8,-1425.0,-1125.0,FR19,-0.2,30.0
+FEEDER-1-C021,FEEDER-1,generator 1 power feeder (P route),10054.2,-1425.0,-1125.0,FR18,-6.8,30.0
+FEEDER-1-C022,FEEDER-1,generator 1 power feeder (P route),9524.6,-1425.0,-1125.0,FR17,-3.4,30.0
+FEEDER-1-C023,FEEDER-1,generator 1 power feeder (P route),8985.0,-1425.0,-1125.0,FR16,-10.0,30.0
+FEEDER-1-C024,FEEDER-1,generator 1 power feeder (P route),8455.4,-1425.0,-1125.0,FR15,-6.6,30.0
+FEEDER-1-C025,FEEDER-1,generator 1 power feeder (P route),7925.8,-1425.0,-1125.0,FR14,-3.2,30.0
+FEEDER-1-C026,FEEDER-1,generator 1 power feeder (P route),7386.2,-1425.0,-1125.0,FR13,-9.8,30.0
+FEEDER-1-C027,FEEDER-1,generator 1 power feeder (P route),6856.6,-1425.0,-1125.0,FR12,-6.4,30.0
+FEEDER-1-C028,FEEDER-1,generator 1 power feeder (P route),6330.0,-1417.5,-1125.9,FR11,-0.0,30.0
+FEEDER-1-C029,FEEDER-1,generator 1 power feeder (P route),6063.0,-1220.0,-1150.0,FR10,266.0,30.0
+EFCS-2-C001,EFCS-2,side 2 flight controls (route 8M with 2M),4997.0,1220.0,-950.0,FR08,266.0,25.0
+EFCS-2-C002,EFCS-2,side 2 flight controls (route 8M with 2M),5265.5,1521.6,-948.6,FR09,1.5,25.0
+EFCS-2-C003,EFCS-2,side 2 flight controls (route 8M with 2M),5805.3,1524.8,-945.7,FR10,8.3,25.0
+EFCS-2-C004,EFCS-2,side 2 flight controls (route 8M with 2M),6335.1,1527.9,-942.8,FR11,5.1,25.0
+EFCS-2-C005,EFCS-2,side 2 flight controls (route 8M with 2M),6864.9,1531.0,-940.0,FR12,1.9,25.0
+EFCS-2-C006,EFCS-2,side 2 flight controls (route 8M with 2M),7404.6,1534.2,-937.1,FR13,8.6,25.0
+EFCS-2-C007,EFCS-2,side 2 flight controls (route 8M with 2M),7934.4,1537.4,-934.2,FR14,5.4,25.0
+EFCS-2-C008,EFCS-2,side 2 flight controls (route 8M with 2M),8464.2,1540.5,-931.4,FR15,2.2,25.0
+EFCS-2-C009,EFCS-2,side 2 flight controls (route 8M with 2M),9004.0,1543.7,-928.5,FR16,9.0,25.0
+EFCS-2-C010,EFCS-2,side 2 flight controls (route 8M with 2M),9533.8,1546.8,-925.6,FR17,5.8,25.0
+EFCS-2-C011,EFCS-2,side 2 flight controls (route 8M with 2M),10063.5,1550.0,-922.8,FR18,2.5,25.0
+EFCS-2-C012,EFCS-2,side 2 flight controls (route 8M with 2M),10603.3,1553.1,-919.9,FR19,9.3,25.0
+EFCS-2-C013,EFCS-2,side 2 flight controls (route 8M with 2M),11133.1,1556.3,-917.0,FR20,6.1,25.0
+EFCS-2-C014,EFCS-2,side 2 flight controls (route 8M with 2M),11662.9,1559.4,-914.2,FR21,2.9,25.0
+EFCS-2-C015,EFCS-2,side 2 flight controls (route 8M with 2M),12202.7,1562.6,-911.3,FR22,9.7,25.0
+EFCS-2-C016,EFCS-2,side 2 flight controls (route 8M with 2M),12732.4,1565.7,-908.4,FR23,6.4,25.0
+EFCS-2-C017,EFCS-2,side 2 flight controls (route 8M with 2M),13262.2,1568.9,-905.6,FR24,3.2,25.0
+EFCS-2-C018,EFCS-2,side 2 flight controls (route 8M with 2M),13792.0,1572.0,-902.7,FR25,0.0,25.0
+EFCS-2-C019,EFCS-2,side 2 flight controls (route 8M with 2M),14326.9,1613.5,-861.5,FR26,1.9,25.0
+EFCS-2-C020,EFCS-2,side 2 flight controls (route 8M with 2M),14800.1,1724.9,-543.4,FR27,-57.9,25.0
+EFCS-2-C021,EFCS-2,side 2 flight controls (route 8M with 2M),14865.4,1724.5,-526.7,FR27,7.4,25.0
+EFCS-2-C022,EFCS-2,side 2 flight controls (route 8M with 2M),15393.9,1718.6,-525.0,FR28,2.9,25.0
+EFCS-2-C023,EFCS-2,side 2 flight controls (route 8M with 2M),15933.4,1712.5,-525.0,FR29,9.4,25.0
+EFCS-2-C024,EFCS-2,side 2 flight controls (route 8M with 2M),16463.0,1706.6,-525.0,FR30,6.0,25.0
+EFCS-2-C025,EFCS-2,side 2 flight controls (route 8M with 2M),16992.6,1700.6,-525.0,FR31,2.6,25.0
+EFCS-2-C026,EFCS-2,side 2 flight controls (route 8M with 2M),17532.1,1694.6,-525.0,FR32,9.1,25.0
+EFCS-2-C027,EFCS-2,side 2 flight controls (route 8M with 2M),18061.7,1688.6,-525.0,FR33,5.7,25.0
+EFCS-2-C028,EFCS-2,side 2 flight controls (route 8M with 2M),18591.3,1682.7,-525.0,FR34,2.3,25.0
+EFCS-2-C029,EFCS-2,side 2 flight controls (route 8M with 2M),19130.9,1676.6,-525.0,FR35,8.9,25.0
+EFCS-2-C030,EFCS-2,side 2 flight controls (route 8M with 2M),19660.4,1670.7,-525.0,FR36,5.4,25.0
+EFCS-2-C031,EFCS-2,side 2 flight controls (route 8M with 2M),20190.0,1664.7,-525.0,FR37,2.0,25.0
+EFCS-2-C032,EFCS-2,side 2 flight controls (route 8M with 2M),20729.6,1658.7,-525.0,FR38,8.6,25.0
+EFCS-2-C033,EFCS-2,side 2 flight controls (route 8M with 2M),21259.1,1652.7,-525.0,FR39,5.1,25.0
+EFCS-2-C034,EFCS-2,side 2 flight controls (route 8M with 2M),21788.7,1646.8,-525.0,FR40,1.7,25.0
+EFCS-2-C035,EFCS-2,side 2 flight controls (route 8M with 2M),22328.3,1640.7,-525.0,FR41,8.3,25.0
+EFCS-2-C036,EFCS-2,side 2 flight controls (route 8M with 2M),22857.9,1634.7,-525.0,FR42,4.9,25.0
+EFCS-2-C037,EFCS-2,side 2 flight controls (route 8M with 2M),23387.4,1628.8,-525.0,FR43,1.4,25.0
+EFCS-2-C038,EFCS-2,side 2 flight controls (route 8M with 2M),23927.0,1622.7,-525.0,FR44,8.0,25.0
+EFCS-2-C039,EFCS-2,side 2 flight controls (route 8M with 2M),24456.6,1616.8,-525.0,FR45,4.6,25.0
+EFCS-2-C040,EFCS-2,side 2 flight controls (route 8M with 2M),24986.2,1610.8,-525.0,FR46,1.2,25.0
+EFCS-2-C041,EFCS-2,side 2 flight controls (route 8M with 2M),25525.7,1604.8,-525.0,FR47,7.7,25.0
+EFCS-2-C042,EFCS-2,side 2 flight controls (route 8M with 2M),26055.3,1598.8,-525.0,FR48,4.3,25.0
+EFCS-2-C043,EFCS-2,side 2 flight controls (route 8M with 2M),26584.9,1592.9,-525.0,FR49,0.9,25.0
+EFCS-2-C044,EFCS-2,side 2 flight controls (route 8M with 2M),27124.4,1586.8,-525.0,FR50,7.4,25.0
+EFCS-2-C045,EFCS-2,side 2 flight controls (route 8M with 2M),27654.0,1580.9,-525.0,FR51,4.0,25.0
+EFCS-2-C046,EFCS-2,side 2 flight controls (route 8M with 2M),28184.7,1575.0,-525.0,FR52,1.7,25.0
+EFCS-2-C047,EFCS-2,side 2 flight controls (route 8M with 2M),28725.5,1486.9,-436.9,FR53,9.5,25.0
+EFCS-2-C048,EFCS-2,side 2 flight controls (route 8M with 2M),29256.8,1388.6,-338.6,FR54,7.8,25.0
+EFCS-2-C049,EFCS-2,side 2 flight controls (route 8M with 2M),29788.0,1290.2,-240.2,FR55,6.0,25.0
+EFCS-2-C050,EFCS-2,side 2 flight controls (route 8M with 2M),30315.9,1156.4,-106.4,FR56,0.9,25.0
+EFCS-2-C051,EFCS-2,side 2 flight controls (route 8M with 2M),30658.0,800.3,249.7,FR57,-190.0,25.0
+EFCS-2-C052,EFCS-2,side 2 flight controls (route 8M with 2M),30852.7,625.7,424.3,FR57,4.7,25.0
+EFCS-2-C053,EFCS-2,side 2 flight controls (route 8M with 2M),31384.8,554.7,495.3,FR58,3.8,25.0
+EFCS-2-C054,EFCS-2,side 2 flight controls (route 8M with 2M),31915.0,452.3,597.7,FR59,1.0,25.0
+EFCS-2-C055,EFCS-2,side 2 flight controls (route 8M with 2M),32454.8,348.0,702.0,FR60,7.8,25.0
+EFCS-2-C056,EFCS-2,side 2 flight controls (route 8M with 2M),32985.0,245.6,804.4,FR61,5.0,25.0
+EFCS-2-C057,EFCS-2,side 2 flight controls (route 8M with 2M),33513.5,150.0,900.0,FR62,0.5,25.0
+EFCS-2-C058,EFCS-2,side 2 flight controls (route 8M with 2M),33780.0,150.0,900.0,FR63,-266.0,25.0
+WING-2-C001,WING-2,side 2 wing harness to slat actuator,5530.0,1220.0,-1050.0,FR09,266.0,20.0
+WING-2-C002,WING-2,side 2 wing harness to slat actuator,5800.4,1519.3,-1050.0,FR10,3.4,20.0
+WING-2-C003,WING-2,side 2 wing harness to slat actuator,6339.8,1518.1,-1050.0,FR11,9.8,20.0
+WING-2-C004,WING-2,side 2 wing harness to slat actuator,6869.2,1516.8,-1050.0,FR12,6.2,20.0
+WING-2-C005,WING-2,side 2 wing harness to slat actuator,7398.6,1515.5,-1050.0,FR13,2.6,20.0
+WING-2-C006,WING-2,side 2 wing harness to slat actuator,7938.0,1514.2,-1050.0,FR14,9.0,20.0
+WING-2-C007,WING-2,side 2 wing harness to slat actuator,8467.4,1512.9,-1050.0,FR15,5.4,20.0
+WING-2-C008,WING-2,side 2 wing harness to slat actuator,8996.8,1511.7,-1050.0,FR16,1.8,20.0
+WING-2-C009,WING-2,side 2 wing harness to slat actuator,9536.2,1510.4,-1050.0,FR17,8.2,20.0
+WING-2-C010,WING-2,side 2 wing harness to slat actuator,10065.6,1509.1,-1050.0,FR18,4.6,20.0
+WING-2-C011,WING-2,side 2 wing harness to slat actuator,10595.0,1507.8,-1050.0,FR19,1.0,20.0
+WING-2-C012,WING-2,side 2 wing harness to slat actuator,11134.4,1506.5,-1050.0,FR20,7.4,20.0
+WING-2-C013,WING-2,side 2 wing harness to slat actuator,11663.8,1505.3,-1050.0,FR21,3.8,20.0
+WING-2-C014,WING-2,side 2 wing harness to slat actuator,12193.2,1504.0,-1050.0,FR22,0.2,20.0
+WING-2-C015,WING-2,side 2 wing harness to slat actuator,12732.5,1502.7,-1050.0,FR23,6.5,20.0
+WING-2-C016,WING-2,side 2 wing harness to slat actuator,13261.9,1501.4,-1050.0,FR24,2.9,20.0
+WING-2-C017,WING-2,side 2 wing harness to slat actuator,13801.3,1500.1,-1050.0,FR25,9.3,20.0
+WING-2-C018,WING-2,side 2 wing harness to slat actuator,14327.9,1466.8,-1061.0,FR26,2.9,20.0
+WING-2-C019,WING-2,side 2 wing harness to slat actuator,14657.6,1907.8,-1186.2,FR27,-200.4,20.0
+WING-2-C020,WING-2,side 2 wing harness to slat actuator,14862.3,2317.8,-1150.0,FR27,4.3,20.0
+WING-2-C021,WING-2,side 2 wing harness to slat actuator,15133.8,2861.5,-1102.0,FR28,-257.2,20.0
+WING-2-C022,WING-2,side 2 wing harness to slat actuator,15392.0,3378.4,-1056.4,FR28,1.0,20.0
+WING-2-C023,WING-2,side 2 wing harness to slat actuator,15663.6,3922.0,-1008.4,FR29,-260.4,20.0
+WING-2-C024,WING-2,side 2 wing harness to slat actuator,15926.2,4447.9,-962.0,FR29,2.2,20.0
+WING-2-C025,WING-2,side 2 wing harness to slat actuator,16197.7,4991.5,-914.0,FR30,-259.3,20.0
+WING-2-C026,WING-2,side 2 wing harness to slat actuator,16460.4,5517.4,-867.6,FR30,3.4,20.0
+WING-2-C027,WING-2,side 2 wing harness to slat actuator,16731.9,6061.0,-819.7,FR31,-258.1,20.0
+WING-2-C028,WING-2,side 2 wing harness to slat actuator,16990.1,6578.0,-774.0,FR31,0.1,20.0
+WING-2-C029,WING-2,side 2 wing harness to slat actuator,17261.6,7121.6,-726.1,FR32,-261.4,20.0
+WING-2-C030,WING-2,side 2 wing harness to slat actuator,17524.2,7647.5,-679.7,FR32,1.2,20.0
+WING-2-C031,WING-2,side 2 wing harness to slat actuator,17795.8,8191.1,-631.7,FR33,-260.2,20.0
+WING-2-C032,WING-2,side 2 wing harness to slat actuator,18061.3,8636.0,-592.9,FR33,5.3,20.0
+WING-2-C033,WING-2,side 2 wing harness to slat actuator,18432.9,9098.2,-553.8,FR34,-156.1,20.0
+WING-2-C034,WING-2,side 2 wing harness to slat actuator,18454.6,9142.3,-550.0,FR34,-134.4,20.0
+FEEDER-2-C001,FEEDER-2,generator 2 power feeder (P route),16681.5,5664.0,-854.3,FR30,224.5,30.0
+FEEDER-2-C002,FEEDER-2,generator 2 power feeder (P route),16478.0,5104.5,-912.5,FR30,21.0,30.0
+FEEDER-2-C003,FEEDER-2,generator 2 power feeder (P route),16455.9,5059.9,-916.3,FR30,-1.1,30.0
+FEEDER-2-C004,FEEDER-2,generator 2 power feeder (P route),16186.7,4515.7,-963.0,FR29,262.7,30.0
+FEEDER-2-C005,FEEDER-2,generator 2 power feeder (P route),15921.8,3980.3,-1008.9,FR29,-2.2,30.0
+FEEDER-2-C006,FEEDER-2,generator 2 power feeder (P route),15921.8,3980.3,-1008.9,FR29,-2.2,30.0
+FEEDER-2-C007,FEEDER-2,generator 2 power feeder (P route),15652.5,3436.1,-1055.7,FR28,261.5,30.0
+FEEDER-2-C008,FEEDER-2,generator 2 power feeder (P route),15387.7,2900.7,-1101.6,FR28,-3.3,30.0
+FEEDER-2-C009,FEEDER-2,generator 2 power feeder (P route),15387.7,2900.7,-1101.6,FR28,-3.3,30.0
+FEEDER-2-C010,FEEDER-2,generator 2 power feeder (P route),15118.4,2356.5,-1148.3,FR27,260.4,30.0
+FEEDER-2-C011,FEEDER-2,generator 2 power feeder (P route),14857.9,1830.1,-1193.5,FR27,-0.1,30.0
+FEEDER-2-C012,FEEDER-2,generator 2 power feeder (P route),14468.7,1436.2,-1099.8,FR26,143.7,30.0
+FEEDER-2-C013,FEEDER-2,generator 2 power feeder (P route),14321.0,1425.0,-1125.0,FR26,-4.0,30.0
+FEEDER-2-C014,FEEDER-2,generator 2 power feeder (P route),13791.4,1425.0,-1125.0,FR25,-0.6,30.0
+FEEDER-2-C015,FEEDER-2,generator 2 power feeder (P route),13251.8,1425.0,-1125.0,FR24,-7.2,30.0
+FEEDER-2-C016,FEEDER-2,generator 2 power feeder (P route),12722.2,1425.0,-1125.0,FR23,-3.8,30.0
+FEEDER-2-C017,FEEDER-2,generator 2 power feeder (P route),12192.6,1425.0,-1125.0,FR22,-0.4,30.0
+FEEDER-2-C018,FEEDER-2,generator 2 power feeder (P route),11653.0,1425.0,-1125.0,FR21,-7.0,30.0
+FEEDER-2-C019,FEEDER-2,generator 2 power feeder (P route),11123.4,1425.0,-1125.0,FR20,-3.6,30.0
+FEEDER-2-C020,FEEDER-2,generator 2 power feeder (P route),10593.8,1425.0,-1125.0,FR19,-0.2,30.0
+FEEDER-2-C021,FEEDER-2,generator 2 power feeder (P route),10054.2,1425.0,-1125.0,FR18,-6.8,30.0
+FEEDER-2-C022,FEEDER-2,generator 2 power feeder (P route),9524.6,1425.0,-1125.0,FR17,-3.4,30.0
+FEEDER-2-C023,FEEDER-2,generator 2 power feeder (P route),8985.0,1425.0,-1125.0,FR16,-10.0,30.0
+FEEDER-2-C024,FEEDER-2,generator 2 power feeder (P route),8455.4,1425.0,-1125.0,FR15,-6.6,30.0
+FEEDER-2-C025,FEEDER-2,generator 2 power feeder (P route),7925.8,1425.0,-1125.0,FR14,-3.2,30.0
+FEEDER-2-C026,FEEDER-2,generator 2 power feeder (P route),7386.2,1425.0,-1125.0,FR13,-9.8,30.0
+FEEDER-2-C027,FEEDER-2,generator 2 power feeder (P route),6856.6,1425.0,-1125.0,FR12,-6.4,30.0
+FEEDER-2-C028,FEEDER-2,generator 2 power feeder (P route),6330.0,1417.5,-1125.9,FR11,-0.0,30.0
+FEEDER-2-C029,FEEDER-2,generator 2 power feeder (P route),6063.0,1220.0,-1150.0,FR10,266.0,30.0
+CABIN-C001,CABIN,"cabin systems (commercial, segregated from technical routes)",4600.0,300.0,1675.0,FR08,-131.0,20.0
+CABIN-C002,CABIN,"cabin systems (commercial, segregated from technical routes)",4740.0,300.0,1675.0,FR08,9.0,20.0
+CABIN-C003,CABIN,"cabin systems (commercial, segregated from technical routes)",5270.0,300.0,1675.0,FR09,6.0,20.0
+CABIN-C004,CABIN,"cabin systems (commercial, segregated from technical routes)",5800.0,300.0,1675.0,FR10,3.0,20.0
+CABIN-C005,CABIN,"cabin systems (commercial, segregated from technical routes)",6330.0,300.0,1675.0,FR11,0.0,20.0
+CABIN-C006,CABIN,"cabin systems (commercial, segregated from technical routes)",6340.0,300.0,1675.0,FR11,10.0,20.0
+CABIN-C007,CABIN,"cabin systems (commercial, segregated from technical routes)",6870.0,300.0,1675.0,FR12,7.0,20.0
+CABIN-C008,CABIN,"cabin systems (commercial, segregated from technical routes)",7400.0,300.0,1675.0,FR13,4.0,20.0
+CABIN-C009,CABIN,"cabin systems (commercial, segregated from technical routes)",7930.0,300.0,1675.0,FR14,1.0,20.0
+CABIN-C010,CABIN,"cabin systems (commercial, segregated from technical routes)",8470.0,300.0,1675.0,FR15,8.0,20.0
+CABIN-C011,CABIN,"cabin systems (commercial, segregated from technical routes)",9000.0,300.0,1675.0,FR16,5.0,20.0
+CABIN-C012,CABIN,"cabin systems (commercial, segregated from technical routes)",9530.0,300.0,1675.0,FR17,2.0,20.0
+CABIN-C013,CABIN,"cabin systems (commercial, segregated from technical routes)",10070.0,300.0,1675.0,FR18,9.0,20.0
+CABIN-C014,CABIN,"cabin systems (commercial, segregated from technical routes)",10600.0,300.0,1675.0,FR19,6.0,20.0
+CABIN-C015,CABIN,"cabin systems (commercial, segregated from technical routes)",11130.0,300.0,1675.0,FR20,3.0,20.0
+CABIN-C016,CABIN,"cabin systems (commercial, segregated from technical routes)",11660.0,300.0,1675.0,FR21,0.0,20.0
+CABIN-C017,CABIN,"cabin systems (commercial, segregated from technical routes)",11670.0,300.0,1675.0,FR21,10.0,20.0
+CABIN-C018,CABIN,"cabin systems (commercial, segregated from technical routes)",12200.0,300.0,1675.0,FR22,7.0,20.0
+CABIN-C019,CABIN,"cabin systems (commercial, segregated from technical routes)",12730.0,300.0,1675.0,FR23,4.0,20.0
+CABIN-C020,CABIN,"cabin systems (commercial, segregated from technical routes)",13260.0,300.0,1675.0,FR24,1.0,20.0
+CABIN-C021,CABIN,"cabin systems (commercial, segregated from technical routes)",13800.0,300.0,1675.0,FR25,8.0,20.0
+CABIN-C022,CABIN,"cabin systems (commercial, segregated from technical routes)",14330.0,300.0,1675.0,FR26,5.0,20.0
+CABIN-C023,CABIN,"cabin systems (commercial, segregated from technical routes)",14860.0,300.0,1675.0,FR27,2.0,20.0
+CABIN-C024,CABIN,"cabin systems (commercial, segregated from technical routes)",15400.0,300.0,1675.0,FR28,9.0,20.0
+CABIN-C025,CABIN,"cabin systems (commercial, segregated from technical routes)",15930.0,300.0,1675.0,FR29,6.0,20.0
+CABIN-C026,CABIN,"cabin systems (commercial, segregated from technical routes)",16460.0,300.0,1675.0,FR30,3.0,20.0
+CABIN-C027,CABIN,"cabin systems (commercial, segregated from technical routes)",16990.0,300.0,1675.0,FR31,0.0,20.0
+CABIN-C028,CABIN,"cabin systems (commercial, segregated from technical routes)",17000.0,300.0,1675.0,FR31,10.0,20.0
+CABIN-C029,CABIN,"cabin systems (commercial, segregated from technical routes)",17530.0,300.0,1675.0,FR32,7.0,20.0
+CABIN-C030,CABIN,"cabin systems (commercial, segregated from technical routes)",18060.0,300.0,1675.0,FR33,4.0,20.0
+CABIN-C031,CABIN,"cabin systems (commercial, segregated from technical routes)",18590.0,300.0,1675.0,FR34,1.0,20.0
+CABIN-C032,CABIN,"cabin systems (commercial, segregated from technical routes)",19130.0,300.0,1675.0,FR35,8.0,20.0
+CABIN-C033,CABIN,"cabin systems (commercial, segregated from technical routes)",19660.0,300.0,1675.0,FR36,5.0,20.0
+CABIN-C034,CABIN,"cabin systems (commercial, segregated from technical routes)",20190.0,300.0,1675.0,FR37,2.0,20.0
+CABIN-C035,CABIN,"cabin systems (commercial, segregated from technical routes)",20730.0,300.0,1675.0,FR38,9.0,20.0
+CABIN-C036,CABIN,"cabin systems (commercial, segregated from technical routes)",21260.0,300.0,1675.0,FR39,6.0,20.0
+CABIN-C037,CABIN,"cabin systems (commercial, segregated from technical routes)",21790.0,300.0,1675.0,FR40,3.0,20.0
+CABIN-C038,CABIN,"cabin systems (commercial, segregated from technical routes)",22320.0,300.0,1675.0,FR41,0.0,20.0
+CABIN-C039,CABIN,"cabin systems (commercial, segregated from technical routes)",22330.0,300.0,1675.0,FR41,10.0,20.0
+CABIN-C040,CABIN,"cabin systems (commercial, segregated from technical routes)",22860.0,300.0,1675.0,FR42,7.0,20.0
+CABIN-C041,CABIN,"cabin systems (commercial, segregated from technical routes)",23390.0,300.0,1675.0,FR43,4.0,20.0
+CABIN-C042,CABIN,"cabin systems (commercial, segregated from technical routes)",23920.0,300.0,1675.0,FR44,1.0,20.0
+CABIN-C043,CABIN,"cabin systems (commercial, segregated from technical routes)",24460.0,300.0,1675.0,FR45,8.0,20.0
+CABIN-C044,CABIN,"cabin systems (commercial, segregated from technical routes)",24990.0,300.0,1675.0,FR46,5.0,20.0
+CABIN-C045,CABIN,"cabin systems (commercial, segregated from technical routes)",25520.0,300.0,1675.0,FR47,2.0,20.0
+CABIN-C046,CABIN,"cabin systems (commercial, segregated from technical routes)",26060.0,300.0,1675.0,FR48,9.0,20.0
+CABIN-C047,CABIN,"cabin systems (commercial, segregated from technical routes)",26590.0,300.0,1675.0,FR49,6.0,20.0
+CABIN-C048,CABIN,"cabin systems (commercial, segregated from technical routes)",27120.0,300.0,1675.0,FR50,3.0,20.0
+CABIN-C049,CABIN,"cabin systems (commercial, segregated from technical routes)",27650.0,300.0,1675.0,FR51,0.0,20.0
+CABIN-C050,CABIN,"cabin systems (commercial, segregated from technical routes)",28190.0,300.0,1675.0,FR52,7.0,20.0
+CABIN-C051,CABIN,"cabin systems (commercial, segregated from technical routes)",28720.0,300.0,1675.0,FR53,4.0,20.0
+CABIN-C052,CABIN,"cabin systems (commercial, segregated from technical routes)",29250.0,300.0,1675.0,FR54,1.0,20.0
+CABIN-C053,CABIN,"cabin systems (commercial, segregated from technical routes)",29500.0,300.0,1675.0,FR54,251.0,20.0
+HYD-GREEN-C001,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",18800.0,-1550.0,-900.0,FR34,211.0,19.0
+HYD-GREEN-C002,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",19130.7,-1549.3,-899.7,FR35,8.7,19.0
+HYD-GREEN-C003,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",19660.3,-1537.7,-895.4,FR36,5.3,19.0
+HYD-GREEN-C004,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",20189.9,-1526.0,-891.0,FR37,1.9,19.0
+HYD-GREEN-C005,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",20729.6,-1514.1,-886.5,FR38,8.6,19.0
+HYD-GREEN-C006,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",21259.2,-1502.4,-882.2,FR39,5.2,19.0
+HYD-GREEN-C007,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",21788.8,-1490.7,-877.8,FR40,1.8,19.0
+HYD-GREEN-C008,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",22328.4,-1478.9,-873.3,FR41,8.4,19.0
+HYD-GREEN-C009,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",22858.1,-1467.2,-868.9,FR42,5.1,19.0
+HYD-GREEN-C010,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",23387.7,-1455.5,-864.6,FR43,1.7,19.0
+HYD-GREEN-C011,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",23927.3,-1443.6,-860.1,FR44,8.3,19.0
+HYD-GREEN-C012,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",24456.9,-1431.9,-855.7,FR45,4.9,19.0
+HYD-GREEN-C013,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",24986.5,-1420.3,-851.4,FR46,1.5,19.0
+HYD-GREEN-C014,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",25526.2,-1408.4,-846.9,FR47,8.2,19.0
+HYD-GREEN-C015,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",26055.8,-1396.7,-842.5,FR48,4.8,19.0
+HYD-GREEN-C016,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",26585.4,-1385.0,-838.1,FR49,1.4,19.0
+HYD-GREEN-C017,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",27125.0,-1373.1,-833.7,FR50,8.0,19.0
+HYD-GREEN-C018,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",27654.7,-1361.5,-829.3,FR51,4.7,19.0
+HYD-GREEN-C019,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",28184.9,-1350.0,-825.0,FR52,1.9,19.0
+HYD-GREEN-C020,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",28724.0,-1196.0,-825.0,FR53,8.0,19.0
+HYD-GREEN-C021,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",29249.9,-1050.0,-825.0,FR54,0.9,19.0
+HYD-GREEN-C022,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",29750.4,-1047.3,-527.5,FR55,-31.6,19.0
+HYD-GREEN-C023,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",29785.3,-1029.8,-517.8,FR55,3.3,19.0
+HYD-GREEN-C024,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",30306.2,-731.5,-411.2,FR56,-8.8,19.0
+HYD-GREEN-C025,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",30323.3,-721.7,-407.7,FR56,8.3,19.0
+HYD-GREEN-C026,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",30839.7,-426.1,-302.2,FR57,-8.3,19.0
+HYD-GREEN-C027,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",30848.4,-422.7,-301.0,FR57,0.4,19.0
+HYD-GREEN-C028,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",31383.8,-397.9,-213.7,FR58,2.8,19.0
+HYD-GREEN-C029,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",31914.6,-347.8,-17.8,FR59,0.6,19.0
+HYD-GREEN-C030,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",32454.7,-296.8,181.6,FR60,7.7,19.0
+HYD-GREEN-C031,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",32985.5,-246.7,377.5,FR61,5.5,19.0
+HYD-GREEN-C032,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",33520.9,-200.0,560.0,FR62,7.9,19.0
+HYD-GREEN-C033,HYD-GREEN,"green hydraulic, MLG bay to elevator/THS actuator",33780.0,-200.0,560.0,FR63,-266.0,19.0
+HYD-YELLOW-C001,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",18800.0,1550.0,-900.0,FR34,211.0,19.0
+HYD-YELLOW-C002,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",19130.7,1549.3,-899.7,FR35,8.7,19.0
+HYD-YELLOW-C003,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",19660.3,1537.7,-895.4,FR36,5.3,19.0
+HYD-YELLOW-C004,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",20189.9,1526.0,-891.0,FR37,1.9,19.0
+HYD-YELLOW-C005,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",20729.6,1514.1,-886.5,FR38,8.6,19.0
+HYD-YELLOW-C006,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",21259.2,1502.4,-882.2,FR39,5.2,19.0
+HYD-YELLOW-C007,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",21788.8,1490.7,-877.8,FR40,1.8,19.0
+HYD-YELLOW-C008,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",22328.4,1478.9,-873.3,FR41,8.4,19.0
+HYD-YELLOW-C009,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",22858.1,1467.2,-868.9,FR42,5.1,19.0
+HYD-YELLOW-C010,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",23387.7,1455.5,-864.6,FR43,1.7,19.0
+HYD-YELLOW-C011,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",23927.3,1443.6,-860.1,FR44,8.3,19.0
+HYD-YELLOW-C012,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",24456.9,1431.9,-855.7,FR45,4.9,19.0
+HYD-YELLOW-C013,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",24986.5,1420.3,-851.4,FR46,1.5,19.0
+HYD-YELLOW-C014,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",25526.2,1408.4,-846.9,FR47,8.2,19.0
+HYD-YELLOW-C015,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",26055.8,1396.7,-842.5,FR48,4.8,19.0
+HYD-YELLOW-C016,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",26585.4,1385.0,-838.1,FR49,1.4,19.0
+HYD-YELLOW-C017,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",27125.0,1373.1,-833.7,FR50,8.0,19.0
+HYD-YELLOW-C018,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",27654.7,1361.5,-829.3,FR51,4.7,19.0
+HYD-YELLOW-C019,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",28184.9,1350.0,-825.0,FR52,1.9,19.0
+HYD-YELLOW-C020,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",28724.0,1196.0,-825.0,FR53,8.0,19.0
+HYD-YELLOW-C021,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",29249.9,1050.0,-825.0,FR54,0.9,19.0
+HYD-YELLOW-C022,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",29750.4,1047.3,-527.5,FR55,-31.6,19.0
+HYD-YELLOW-C023,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",29785.3,1029.8,-517.8,FR55,3.3,19.0
+HYD-YELLOW-C024,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",30306.2,731.5,-411.2,FR56,-8.8,19.0
+HYD-YELLOW-C025,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",30323.3,721.7,-407.7,FR56,8.3,19.0
+HYD-YELLOW-C026,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",30839.7,426.1,-302.2,FR57,-8.3,19.0
+HYD-YELLOW-C027,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",30848.4,422.7,-301.0,FR57,0.4,19.0
+HYD-YELLOW-C028,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",31383.8,397.9,-213.7,FR58,2.8,19.0
+HYD-YELLOW-C029,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",31914.6,347.8,-17.8,FR59,0.6,19.0
+HYD-YELLOW-C030,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",32454.7,296.8,181.6,FR60,7.7,19.0
+HYD-YELLOW-C031,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",32985.5,246.7,377.5,FR61,5.5,19.0
+HYD-YELLOW-C032,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",33520.9,200.0,560.0,FR62,7.9,19.0
+HYD-YELLOW-C033,HYD-YELLOW,"yellow hydraulic, MLG bay to elevator/THS actuator",33780.0,200.0,560.0,FR63,-266.0,19.0
+HYD-BLUE-C001,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",3300.0,-450.0,-1000.0,FR05,168.0,19.0
+HYD-BLUE-C002,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",3665.3,-517.2,-981.3,FR06,0.3,19.0
+HYD-BLUE-C003,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",4079.4,-943.1,-863.0,FR07,-118.6,19.0
+HYD-BLUE-C004,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",4201.5,-1068.7,-828.1,FR07,3.5,19.0
+HYD-BLUE-C005,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",4591.4,-1466.4,-633.6,FR08,-139.6,19.0
+HYD-BLUE-C006,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",4734.9,-1609.9,-490.1,FR08,3.9,19.0
+HYD-BLUE-C007,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",5205.1,-1800.0,-300.0,FR09,-58.9,19.0
+HYD-BLUE-C008,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",5264.9,-1800.0,-300.0,FR09,0.9,19.0
+HYD-BLUE-C009,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",5805.2,-1800.0,-293.2,FR10,8.2,19.0
+HYD-BLUE-C010,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",6334.9,-1800.0,-284.9,FR11,4.9,19.0
+HYD-BLUE-C011,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",6864.5,-1800.0,-276.5,FR12,1.5,19.0
+HYD-BLUE-C012,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",7404.2,-1800.0,-268.0,FR13,8.2,19.0
+HYD-BLUE-C013,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",7933.9,-1800.0,-259.7,FR14,4.9,19.0
+HYD-BLUE-C014,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",8463.5,-1800.0,-251.4,FR15,1.5,19.0
+HYD-BLUE-C015,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",9003.2,-1800.0,-242.9,FR16,8.2,19.0
+HYD-BLUE-C016,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",9532.9,-1800.0,-234.5,FR17,4.9,19.0
+HYD-BLUE-C017,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",10062.5,-1800.0,-226.2,FR18,1.5,19.0
+HYD-BLUE-C018,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",10602.2,-1800.0,-217.7,FR19,8.2,19.0
+HYD-BLUE-C019,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",11131.9,-1800.0,-209.3,FR20,4.9,19.0
+HYD-BLUE-C020,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",11661.5,-1800.0,-201.0,FR21,1.5,19.0
+HYD-BLUE-C021,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",12201.2,-1800.0,-192.5,FR22,8.2,19.0
+HYD-BLUE-C022,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",12730.9,-1800.0,-184.2,FR23,4.9,19.0
+HYD-BLUE-C023,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",13260.6,-1800.0,-175.8,FR24,1.6,19.0
+HYD-BLUE-C024,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",13800.2,-1800.0,-167.3,FR25,8.2,19.0
+HYD-BLUE-C025,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",14329.9,-1800.0,-159.0,FR26,4.9,19.0
+HYD-BLUE-C026,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",14859.6,-1800.0,-150.6,FR27,1.6,19.0
+HYD-BLUE-C027,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",15399.6,-1800.0,-150.0,FR28,8.6,19.0
+HYD-BLUE-C028,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",15928.7,-1800.0,-150.0,FR29,4.7,19.0
+HYD-BLUE-C029,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",16457.8,-1800.0,-150.0,FR30,0.8,19.0
+HYD-BLUE-C030,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",16996.9,-1800.0,-150.0,FR31,6.9,19.0
+HYD-BLUE-C031,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",17526.0,-1800.0,-150.0,FR32,3.0,19.0
+HYD-BLUE-C032,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",18056.5,-1808.8,-150.0,FR33,0.5,19.0
+HYD-BLUE-C033,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",18592.4,-1800.0,-317.4,FR34,3.4,19.0
+HYD-BLUE-C034,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",18962.2,-1712.8,-756.1,FR35,-159.8,19.0
+HYD-BLUE-C035,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",19126.8,-1575.0,-825.0,FR35,4.8,19.0
+HYD-BLUE-C036,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",19663.5,-1575.0,-825.0,FR36,8.5,19.0
+HYD-BLUE-C037,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",20190.2,-1575.0,-825.0,FR37,2.2,19.0
+HYD-BLUE-C038,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",20724.6,-1575.0,-900.0,FR38,3.6,19.0
+HYD-BLUE-C039,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",21254.3,-1575.0,-900.0,FR39,0.3,19.0
+HYD-BLUE-C040,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",21794.0,-1575.0,-900.0,FR40,7.0,19.0
+HYD-BLUE-C041,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",22323.7,-1575.0,-900.0,FR41,3.7,19.0
+HYD-BLUE-C042,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",22853.3,-1575.0,-900.0,FR42,0.3,19.0
+HYD-BLUE-C043,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",23393.0,-1575.0,-900.0,FR43,7.0,19.0
+HYD-BLUE-C044,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",23922.7,-1575.0,-900.0,FR44,3.7,19.0
+HYD-BLUE-C045,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",24452.4,-1575.0,-900.0,FR45,0.4,19.0
+HYD-BLUE-C046,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",24992.1,-1575.0,-900.0,FR46,7.1,19.0
+HYD-BLUE-C047,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",25521.7,-1575.0,-900.0,FR47,3.7,19.0
+HYD-BLUE-C048,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",26060.8,-1575.0,-851.6,FR48,9.8,19.0
+HYD-BLUE-C049,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",26591.5,-1575.0,-825.0,FR49,7.5,19.0
+HYD-BLUE-C050,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",27123.8,-1515.2,-825.0,FR50,6.8,19.0
+HYD-BLUE-C051,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",27657.7,-1444.0,-825.0,FR51,7.7,19.0
+HYD-BLUE-C052,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",28171.3,-1280.7,-818.5,FR52,-11.7,19.0
+HYD-BLUE-C053,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",28184.1,-1273.6,-823.4,FR52,1.1,19.0
+HYD-BLUE-C054,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",28725.5,-1117.7,-825.0,FR53,9.5,19.0
+HYD-BLUE-C055,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",29254.7,-965.1,-825.0,FR54,5.7,19.0
+HYD-BLUE-C056,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",29785.3,-788.2,-825.0,FR55,3.3,19.0
+HYD-BLUE-C057,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",30272.4,-672.7,-528.3,FR56,-42.6,19.0
+HYD-BLUE-C058,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",30320.4,-621.7,-507.2,FR56,5.4,19.0
+HYD-BLUE-C059,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",30701.0,-174.9,-358.3,FR57,-147.0,19.0
+HYD-BLUE-C060,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",30850.6,-6.6,-302.2,FR57,2.6,19.0
+HYD-BLUE-C061,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",31386.4,-23.4,-222.1,FR58,5.4,19.0
+HYD-BLUE-C062,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",31915.8,-75.7,-47.5,FR59,1.8,19.0
+HYD-BLUE-C063,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",32454.7,-129.0,130.1,FR60,7.7,19.0
+HYD-BLUE-C064,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",32984.2,-181.4,304.7,FR61,4.2,19.0
+HYD-BLUE-C065,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",33457.4,-92.5,514.8,FR62,-55.6,19.0
+HYD-BLUE-C066,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",33513.2,-1.7,559.2,FR62,0.2,19.0
+HYD-BLUE-C067,HYD-BLUE,"blue hydraulic, cockpit to elevator/THS actuator",33780.0,0.0,560.0,FR63,-266.0,19.0

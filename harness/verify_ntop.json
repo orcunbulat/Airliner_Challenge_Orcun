@@ -1,0 +1,123 @@
+{
+ "EFCS-1": {
+  "samples": 1482,
+  "min_gap_to_structure_mm": 14.7,
+  "at": [
+   30962,
+   -601,
+   449
+  ],
+  "router_estimate_mm": 14.7,
+  "tube_field_on_centerline": -12.5,
+  "radius": 12.5
+ },
+ "WING-1": {
+  "samples": 898,
+  "min_gap_to_structure_mm": 18.0,
+  "at": [
+   5771,
+   -1519,
+   -1050
+  ],
+  "router_estimate_mm": 17.8,
+  "tube_field_on_centerline": -10.0,
+  "radius": 10.0
+ },
+ "FEEDER-1": {
+  "samples": 657,
+  "min_gap_to_structure_mm": 44.4,
+  "at": [
+   6397,
+   -1425,
+   -1125
+  ],
+  "router_estimate_mm": 36.8,
+  "tube_field_on_centerline": -15.0,
+  "radius": 15.0
+ },
+ "EFCS-2": {
+  "samples": 1482,
+  "min_gap_to_structure_mm": 14.7,
+  "at": [
+   30962,
+   601,
+   449
+  ],
+  "router_estimate_mm": 14.7,
+  "tube_field_on_centerline": -12.5,
+  "radius": 12.5
+ },
+ "WING-2": {
+  "samples": 898,
+  "min_gap_to_structure_mm": 18.0,
+  "at": [
+   5771,
+   1519,
+   -1050
+  ],
+  "router_estimate_mm": 17.8,
+  "tube_field_on_centerline": -10.0,
+  "radius": 10.0
+ },
+ "FEEDER-2": {
+  "samples": 657,
+  "min_gap_to_structure_mm": 44.4,
+  "at": [
+   6397,
+   1425,
+   -1125
+  ],
+  "router_estimate_mm": 36.8,
+  "tube_field_on_centerline": -15.0,
+  "radius": 15.0
+ },
+ "CABIN": {
+  "samples": 1246,
+  "min_gap_to_structure_mm": 70.5,
+  "at": [
+   4660,
+   300,
+   1675
+  ],
+  "router_estimate_mm": 66.7,
+  "tube_field_on_centerline": -10.0,
+  "radius": 10.0
+ },
+ "HYD-GREEN": {
+  "samples": 816,
+  "min_gap_to_structure_mm": 15.5,
+  "at": [
+   30971,
+   -420,
+   -300
+  ],
+  "router_estimate_mm": 15.5,
+  "tube_field_on_centerline": -9.5,
+  "radius": 9.5
+ },
+ "HYD-YELLOW": {
+  "samples": 816,
+  "min_gap_to_structure_mm": 15.5,
+  "at": [
+   30971,
+   420,
+   -300
+  ],
+  "router_estimate_mm": 15.5,
+  "tube_field_on_centerline": -9.5,
+  "radius": 9.5
+ },
+ "HYD-BLUE": {
+  "samples": 1775,
+  "min_gap_to_structure_mm": 15.5,
+  "at": [
+   30979,
+   0,
+   -300
+  ],
+  "router_estimate_mm": 15.5,
+  "tube_field_on_centerline": -9.5,
+  "radius": 9.5
+ },
+ "_s": 541.9
+}
