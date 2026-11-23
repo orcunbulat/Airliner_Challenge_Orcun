@@ -1,0 +1,60 @@
+{
+ "section": "section_27",
+ "vars_sample": [
+  {
+   "name": "Point List Variable",
+   "id": "HYD-YELLOW live points",
+   "funcId": "core.var<list<point>>",
+   "blockFuncId": "import_points<file_path,unit_length_enum>"
+  },
+  {
+   "name": "Text Variable",
+   "id": "HYD-BLUE live path",
+   "funcId": "core.var<text>",
+   "blockFuncId": ""
+  },
+  {
+   "name": "Point List Variable",
+   "id": "HYD-BLUE live points",
+   "funcId": "core.var<list<point>>",
+   "blockFuncId": "import_points<file_path,unit_length_enum>"
+  }
+ ],
+ "state": {
+  "Side 1 technical wiring (29 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Side 1 technical wiring (29 routes)": "e_OK",
+  "Side 2 technical wiring (31 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Side 2 technical wiring (31 routes)": "e_OK",
+  "Power feeders (6 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Power feeders (6 routes)": "e_OK",
+  "Cabin systems wiring (61 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Cabin systems wiring (61 routes)": "e_OK",
+  "IFE and seat power (46 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "IFE and seat power (46 routes)": "e_OK",
+  "Air-conditioning ducts (5 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Air-conditioning ducts (5 routes)": "e_OK",
+  "Hydraulic green (9 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Hydraulic green (9 routes)": "e_OK",
+  "Hydraulic blue (4 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Hydraulic blue (4 routes)": "e_OK",
+  "Hydraulic yellow (8 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Hydraulic yellow (8 routes)": "e_OK",
+  "APU fuel line (1 route) move": "No block with the id \"section_27\" exists in the notebook.",
+  "APU fuel line (1 route)": "e_OK",
+  "Potable water (5 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Potable water (5 routes)": "e_OK",
+  "Vacuum waste (3 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Vacuum waste (3 routes)": "e_OK",
+  "Crew oxygen (2 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Crew oxygen (2 routes)": "e_OK",
+  "Pitot-static (3 routes) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Pitot-static (3 routes)": "e_OK",
+  "Clamps (1425) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Clamps (1425)": "e_OK",
+  "Systems equipment, PSUs and seat boxes move": "No block with the id \"section_27\" exists in the notebook.",
+  "Systems equipment, PSUs and seat boxes": "e_OK",
+  "Cabin interior (seats, bins, galleys, lavatories) move": "No block with the id \"section_27\" exists in the notebook.",
+  "Cabin interior (seats, bins, galleys, lavatories)": "e_OK"
+ },
+ "hidden_old": 17
+}

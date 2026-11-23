@@ -1,0 +1,176 @@
+{
+ "Side 2 technical wiring (31 routes)": {
+  "color": [
+   0.62,
+   0.32,
+   0.98
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Side 2 technical wiring (31 routes) graph": {
+  "visible": false
+ },
+ "Fuel, water, waste and oxygen lines (9 routes)": {
+  "color": [
+   0.45,
+   0.82,
+   1.0
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Fuel, water, waste and oxygen lines (9 routes) graph": {
+  "visible": false
+ },
+ "Cabin, IFE and seat-power wiring (111 routes)": {
+  "color": [
+   0.0,
+   0.82,
+   0.92
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Cabin, IFE and seat-power wiring (111 routes) graph": {
+  "visible": false
+ },
+ "Side 1 technical wiring (30 routes)": {
+  "color": [
+   1.0,
+   0.55,
+   0.05
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Side 1 technical wiring (30 routes) graph": {
+  "visible": false
+ },
+ "Power feeders (5 routes)": {
+  "color": [
+   0.93,
+   0.12,
+   0.14
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Power feeders (5 routes) graph": {
+  "visible": false
+ },
+ "Air-conditioning ducts and pitot-static (8 routes)": {
+  "color": [
+   0.8,
+   0.83,
+   0.88
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Air-conditioning ducts and pitot-static (8 routes) graph": {
+  "visible": false
+ },
+ "Hydraulic lines (green, blue, yellow) (21 routes)": {
+  "color": [
+   0.1,
+   0.78,
+   0.28
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Hydraulic lines (green, blue, yellow) (21 routes) graph": {
+  "visible": false
+ },
+ "Clamps (1246)": {
+  "color": [
+   0.33,
+   0.35,
+   0.4
+  ],
+  "opacity": 1.0,
+  "visible": false
+ },
+ "Clamps (1246) graph": {
+  "visible": false
+ },
+ "Systems equipment, PSUs and seat boxes": {
+  "color": [
+   0.22,
+   0.23,
+   0.27
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Frames (display)": {
+  "visible": false
+ },
+ "Stringers (display)": {
+  "visible": false
+ },
+ "Floor beams with systems holes": {
+  "visible": false
+ },
+ "Bulkheads with grommet holes": {
+  "visible": false
+ },
+ "Ribs R (display)": {
+  "visible": false
+ },
+ "Ribs L (display)": {
+  "visible": false
+ },
+ "Spars and center box (display)": {
+  "visible": false
+ },
+ "Systems holes: floor beams": {
+  "visible": false
+ },
+ "Fuselage structure (display)": {
+  "color": [
+   0.62,
+   0.65,
+   0.7
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Wing structure (display)": {
+  "color": [
+   0.55,
+   0.58,
+   0.64
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "Cabin interior (seats, bins, galleys, lavatories)": {
+  "color": [
+   0.3,
+   0.38,
+   0.55
+  ],
+  "opacity": 1.0,
+  "visible": true
+ },
+ "OML Viz": {
+  "color": [
+   0.8,
+   0.83,
+   0.88
+  ],
+  "opacity": 0.12,
+  "visible": true
+ },
+ "Airliner final geometry": {
+  "color": [
+   0.7,
+   0.72,
+   0.76
+  ],
+  "opacity": 1.0,
+  "visible": false
+ }
+}

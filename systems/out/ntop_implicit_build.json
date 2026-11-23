@@ -1,0 +1,27 @@
+{
+ "deleted": [
+  "Fuselage structure (display)",
+  "Wing structure (display)",
+  "Side 2 technical wiring (31 routes) graph",
+  "Fuel, water, waste and oxygen lines (11 routes) graph",
+  "Cabin, IFE and seat-power wiring (111 routes) graph",
+  "Side 1 technical wiring (30 routes) graph",
+  "Power feeders (5 routes) graph",
+  "Air-conditioning ducts and pitot-static (7 routes) graph",
+  "Hydraulic lines (green, blue, yellow) (21 routes) graph",
+  "Clamps (1490) graph",
+  "Side 2 technical wiring (31 routes)",
+  "Fuel, water, waste and oxygen lines (11 routes)",
+  "Cabin, IFE and seat-power wiring (111 routes)",
+  "Side 1 technical wiring (30 routes)",
+  "Power feeders (5 routes)",
+  "Air-conditioning ducts and pitot-static (7 routes)",
+  "Hydraulic lines (green, blue, yellow) (21 routes)",
+  "Clamps (1490)",
+  "Systems equipment, PSUs and seat boxes",
+  "Cabin interior (seats, bins, galleys, lavatories)",
+  "Airliner final geometry"
+ ],
+ "errors": [],
+ "output": "set"
+}

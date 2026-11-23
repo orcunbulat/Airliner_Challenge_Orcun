@@ -1,0 +1,18 @@
+{
+ "wing_trunks": [
+  "WING-TE-2",
+  "WING-LE-2",
+  "FEEDER-1",
+  "FEEDER-2",
+  "WING-TE-1",
+  "HYD-G-WL",
+  "HYD-Y-WR"
+ ],
+ "wing_turn_old": 6883,
+ "wing_turn_new": 2858,
+ "turn_cut": "58%",
+ "all_turn_cut": "22%",
+ "arcs_old": 884,
+ "arcs_new": 781,
+ "routes_compared": 202
+}

@@ -1,0 +1,83 @@
+{
+ "Floor beams with systems holes inputs": [
+  {
+   "name": "Blend Type",
+   "type": "blend_enum",
+   "isReturnValue": false
+  },
+  {
+   "name": "Blend Radius",
+   "type": "real_field",
+   "isReturnValue": false
+  },
+  {
+   "name": "Primary Body",
+   "type": "implicit",
+   "isReturnValue": false
+  },
+  {
+   "name": "Subtraction Bodies",
+   "type": "list<implicit>",
+   "isReturnValue": false
+  },
+  {
+   "name": "Implicit Body_83",
+   "type": "implicit",
+   "isReturnValue": true
+  }
+ ],
+ "Bulkheads with grommet holes inputs": [
+  {
+   "name": "Blend Type",
+   "type": "blend_enum",
+   "isReturnValue": false
+  },
+  {
+   "name": "Blend Radius",
+   "type": "real_field",
+   "isReturnValue": false
+  },
+  {
+   "name": "Primary Body",
+   "type": "implicit",
+   "isReturnValue": false
+  },
+  {
+   "name": "Subtraction Bodies",
+   "type": "list<implicit>",
+   "isReturnValue": false
+  },
+  {
+   "name": "Implicit Body_84",
+   "type": "implicit",
+   "isReturnValue": true
+  }
+ ],
+ "state": {
+  "Systems holes: floor beams": {
+   "blockId": "Systems holes: floor beams",
+   "buildState": "e_OK",
+   "pauseState": "e_UNPAUSED"
+  },
+  "Systems holes: aft bulkhead": {
+   "blockId": "Systems holes: aft bulkhead",
+   "buildState": "e_OK",
+   "pauseState": "e_UNPAUSED"
+  },
+  "Floor beams with systems holes": {
+   "blockId": "Floor beams with systems holes",
+   "buildState": "e_OK",
+   "pauseState": "e_UNPAUSED"
+  },
+  "Bulkheads with grommet holes": {
+   "blockId": "Bulkheads with grommet holes",
+   "buildState": "e_OK",
+   "pauseState": "e_UNPAUSED"
+  },
+  "Check: primary structure (holed)": {
+   "blockId": "Check: primary structure (holed)",
+   "buildState": "e_OK",
+   "pauseState": "e_UNPAUSED"
+  }
+ }
+}

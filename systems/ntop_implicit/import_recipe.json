@@ -1,0 +1,174 @@
+{
+ "description": "",
+ "displayname": "",
+ "inputs": [],
+ "namespaces": [],
+ "name": "systems_implicit_import",
+ "version": [
+  1,
+  0,
+  0
+ ],
+ "body": [
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_SIDE2",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/SIDE2.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_SIDE2",
+   "name": "Side 2 technical wiring (31 routes) graph",
+   "type": "thick_lattice",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_FLUID",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/FLUID.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_FLUID",
+   "name": "Fuel, water, waste and oxygen lines (9 routes) graph",
+   "type": "thick_lattice",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_CABIN-W",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/CABIN-W.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_CABIN-W",
+   "name": "Cabin, IFE and seat-power wiring (111 routes) graph",
+   "type": "thick_lattice",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_SIDE1",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/SIDE1.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_SIDE1",
+   "name": "Side 1 technical wiring (30 routes) graph",
+   "type": "thick_lattice",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_PWR",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/PWR.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_PWR",
+   "name": "Power feeders (5 routes) graph",
+   "type": "thick_lattice",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_AIR",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/AIR.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_AIR",
+   "name": "Air-conditioning ducts and pitot-static (8 routes) graph",
+   "type": "thick_lattice",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_HYD",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/HYD.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_HYD",
+   "name": "Hydraulic lines (green, blue, yellow) (21 routes) graph",
+   "type": "thick_lattice",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_thick_lattice<file_path>",
+    "type": "thick_lattice",
+    "id": "t_CLAMPS",
+    "name": "import_thick_lattice",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_implicit/CLAMPS.ltcx"
+      }
+     }
+    ]
+   },
+   "id": "inst_CLAMPS",
+   "name": "Clamps (1246) graph",
+   "type": "thick_lattice",
+   "variable": true
+  }
+ ]
+}

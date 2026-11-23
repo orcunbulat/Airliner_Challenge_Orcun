@@ -1,0 +1,105 @@
+{
+ "SIDE2": {
+  "name": "Side 2 technical wiring (31 routes)",
+  "file": "SIDE2.ltcx",
+  "color": [
+   0.62,
+   0.32,
+   0.98
+  ],
+  "routes": 31,
+  "nodes": 945,
+  "beams": 914,
+  "length_m": 97.8
+ },
+ "FLUID": {
+  "name": "Fuel, water, waste and oxygen lines (9 routes)",
+  "file": "FLUID.ltcx",
+  "color": [
+   0.45,
+   0.82,
+   1.0
+  ],
+  "routes": 9,
+  "nodes": 719,
+  "beams": 710,
+  "length_m": 62.8
+ },
+ "CABIN-W": {
+  "name": "Cabin, IFE and seat-power wiring (111 routes)",
+  "file": "CABIN-W.ltcx",
+  "color": [
+   0.0,
+   0.82,
+   0.92
+  ],
+  "routes": 111,
+  "nodes": 2307,
+  "beams": 2196,
+  "length_m": 145.8
+ },
+ "SIDE1": {
+  "name": "Side 1 technical wiring (30 routes)",
+  "file": "SIDE1.ltcx",
+  "color": [
+   1.0,
+   0.55,
+   0.05
+  ],
+  "routes": 30,
+  "nodes": 942,
+  "beams": 912,
+  "length_m": 93.1
+ },
+ "PWR": {
+  "name": "Power feeders (5 routes)",
+  "file": "PWR.ltcx",
+  "color": [
+   0.93,
+   0.12,
+   0.14
+  ],
+  "routes": 5,
+  "nodes": 581,
+  "beams": 576,
+  "length_m": 71.3
+ },
+ "AIR": {
+  "name": "Air-conditioning ducts and pitot-static (8 routes)",
+  "file": "AIR.ltcx",
+  "color": [
+   0.8,
+   0.83,
+   0.88
+  ],
+  "routes": 8,
+  "nodes": 1007,
+  "beams": 999,
+  "length_m": 124.4
+ },
+ "HYD": {
+  "name": "Hydraulic lines (green, blue, yellow) (21 routes)",
+  "file": "HYD.ltcx",
+  "color": [
+   0.1,
+   0.78,
+   0.28
+  ],
+  "routes": 21,
+  "nodes": 1482,
+  "beams": 1461,
+  "length_m": 97.9
+ },
+ "CLAMPS": {
+  "name": "Clamps (1246)",
+  "file": "CLAMPS.ltcx",
+  "color": [
+   0.33,
+   0.35,
+   0.4
+  ],
+  "routes": 0,
+  "nodes": 2492,
+  "beams": 1246
+ }
+}

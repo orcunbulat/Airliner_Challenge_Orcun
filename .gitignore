@@ -18,3 +18,18 @@ harness/router3d_superseded.py.txt
 *.ntop.bak
 __pycache__/
 *.pyc
+*.ntop.bak*
+
+# systems router: regenerable samples, meshes, frames and old runs (~860 MB)
+systems/ntop_import/
+systems/out/ntop_glide/
+systems/out/ntop_orbit/
+systems/out/prev_v3/
+systems/out/run*/
+systems/out/*.npz
+systems/out/*.gif
+systems/out/chk_*.png
+systems/out/log_*.txt
+systems/out/run_*.txt
+# 4K film (51 MB) stays local; the 1080p and web copies are tracked
+systems/out/airliner_systems_routing.mp4

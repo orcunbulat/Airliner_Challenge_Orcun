@@ -1,0 +1,313 @@
+<title>Airliner Challenge Findings</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~74ch) with full-width tables; drawing-sheet title block up top, findings as numbered log entries */
+:root {
+  --bg: #f4f6f8; --surface: #ffffff; --ink: #172030; --muted: #556275; --rule: #d6dce4; --accent: #1f5fd1;
+  --ok: #1d7a46; --ok-bg: #e2f3e9; --part: #8a5a00; --part-bg: #fbefd6; --desc: #39539a; --desc-bg: #e3e9f8; --no: #6b7280; --no-bg: #eceef1;
+  --code-bg: #eef1f5;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f141b; --surface: #161d27; --ink: #e4e9f0; --muted: #9aa7b8; --rule: #2a3442; --accent: #6ea0ff;
+  --ok: #6fd39b; --ok-bg: #12301f; --part: #f0c26a; --part-bg: #33270f; --desc: #a9bbf0; --desc-bg: #1c2645; --no: #a3abb6; --no-bg: #222a35;
+  --code-bg: #1d2531; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f141b; --surface: #161d27; --ink: #e4e9f0; --muted: #9aa7b8; --rule: #2a3442; --accent: #6ea0ff;
+  --ok: #6fd39b; --ok-bg: #12301f; --part: #f0c26a; --part-bg: #33270f; --desc: #a9bbf0; --desc-bg: #1c2645; --no: #a3abb6; --no-bg: #222a35;
+  --code-bg: #1d2531; color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font: 400 15.5px/1.62 var(--f-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px; }
+.wrap { max-width: 980px; margin: 0 auto; display: grid; gap: 40px; }
+.col { max-width: 74ch; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 26px; font-weight: 600; }
+h3 { font-size: 18px; font-weight: 600; }
+p { margin: 0; }
+section { display: grid; gap: 16px; }
+a { color: var(--accent); }
+code, .mono { font-family: var(--f-mono); font-size: 0.88em; }
+code { background: var(--code-bg); padding: 1px 5px; border-radius: 3px; }
+.eyebrow { font: 500 12px/1 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+
+/* title block, like a drawing sheet */
+.titleblock { border: 1.5px solid var(--ink); background: var(--surface); display: grid; grid-template-columns: 1fr auto; }
+.titleblock .main { padding: 22px 24px; display: grid; gap: 12px; min-width: 0; }
+.titleblock .lead { font-size: 17px; max-width: 70ch; }
+.titleblock dl { margin: 0; display: grid; grid-template-columns: auto auto; border-left: 1.5px solid var(--ink); font-size: 13px; }
+.titleblock dt, .titleblock dd { margin: 0; padding: 7px 12px; border-bottom: 1px solid var(--rule); }
+.titleblock dt { font: 500 11px/1.4 var(--f-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.titleblock dd { font-weight: 500; }
+@media (max-width: 720px) { .titleblock { grid-template-columns: 1fr; } .titleblock dl { border-left: 0; border-top: 1.5px solid var(--ink); } }
+
+figure { margin: 0; display: grid; gap: 8px; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: #101318; }
+figcaption { font-size: 13px; color: var(--muted); }
+.figs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 720px) { .figs { grid-template-columns: 1fr; } }
+
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+.kpi { background: var(--surface); padding: 14px 16px; display: grid; gap: 4px; }
+.kpi b { font: 600 26px/1.1 var(--f-display); font-variant-numeric: tabular-nums; }
+.kpi span { font-size: 13px; color: var(--muted); }
+@media (max-width: 720px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.tbl { overflow-x: auto; border: 1px solid var(--rule); background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--rule); }
+th { font: 500 11.5px/1.3 var(--f-mono); letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); background: var(--code-bg); }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+
+.chip { display: inline-block; font: 500 11.5px/1 var(--f-mono); padding: 4px 7px; border-radius: 3px; white-space: nowrap; }
+.chip.ok { color: var(--ok); background: var(--ok-bg); }
+.chip.part { color: var(--part); background: var(--part-bg); }
+.chip.desc { color: var(--desc); background: var(--desc-bg); }
+.chip.no { color: var(--no); background: var(--no-bg); }
+
+ol.log { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: f; border-top: 1px solid var(--rule); }
+ol.log li { counter-increment: f; display: grid; grid-template-columns: 52px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+ol.log li::before { content: "F" counter(f, decimal-leading-zero); font: 500 13px/1.6 var(--f-mono); color: var(--muted); }
+ol.log li > div { display: grid; gap: 4px; min-width: 0; }
+ol.log b { font-weight: 600; }
+.sev { margin-left: 6px; }
+
+ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+pre.mermaid { background: var(--surface); border: 1px solid var(--rule); padding: 12px; overflow-x: auto; margin: 0; }
+.note { font-size: 13.5px; color: var(--muted); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+
+<header class="titleblock">
+  <div class="main">
+    <span class="eyebrow">Commercial airliner challenge · write-up</span>
+    <h1>Airframe structure and routed systems, built with the Notebook API</h1>
+    <p class="lead">Starting from the seed OML, I added the airframe structure as 7 list-processed part families (217 parts) and routed 10 A320-style wiring and hydraulic lines through it with a 3D path-finder. The routing runs live inside the notebook through Run Command. A ±2,000 mm fuselage change regenerates the structure in about 15 s and re-plans every route in about 3 minutes.</p>
+  </div>
+  <dl>
+    <dt>Author</dt><dd>Orçun Bulat (with Claude Code, Opus 5.5)</dd>
+    <dt>Build</dt><dd>nTop 6.3.3, Notebook API over SSH</dd>
+    <dt>Work done</dt><dd>2026-11-11 (about 6½ h); events run 2026-11-13</dd>
+    <dt>Repo</dt><dd><a href="https://github.com/orcunbulat/Airliner_Challenge_Orcun">Airliner_Challenge_Orcun</a></dd>
+    <dt>Notebook</dt><dd><code>Airliner - Airframe.ntop</code></dd>
+  </dl>
+</header>
+
+<figure>
+  <img src="airliner_systems.webp" alt="Animation: the airliner skin fades to show frames, stringers and wing structure; ten colored routes draw in; close-up of the aft pressure bulkhead; exploded view; fuselage stretches 2,000 mm and the routes are re-planned." width="800" height="450">
+  <figcaption>27 s loop, rendered offline with VTK from nTop-sampled fields and the router's route files (details in F09). Route tubes are drawn 4× thicker so they show at full-aircraft distance.</figcaption>
+</figure>
+
+<div class="kpis">
+  <div class="kpi"><b>217</b><span>airframe parts in 7 list-processed families</span></div>
+  <div class="kpi"><b>10</b><span>routes, 210 m of harness and tube</span></div>
+  <div class="kpi"><b>14.7 mm</b><span>minimum clearance to structure, measured on the nTop bodies (rule: 9.5)</span></div>
+  <div class="kpi"><b>~180 s</b><span>fuselage-length edit → routes rebuilt in the notebook</span></div>
+</div>
+
+<section class="col">
+  <span class="eyebrow">01 · What was built</span>
+  <h2>Scope covered</h2>
+  <p>I worked on two of the required subsystems, structures and cable/hydraulic routing, plus the change-propagation and verification checks around them. Seats, doors, landing-gear detail and fasteners as catalog parts are not in this iteration. The clamp positions are written out as a fastener-style list, but no catalog geometry is placed.</p>
+</section>
+
+<section>
+  <div class="tbl"><table>
+    <thead><tr><th>Family (notebook section)</th><th>Count at L 37,500</th><th>How it's built</th><th>Check</th></tr></thead>
+    <tbody>
+      <tr><td>Frames (17)</td><td class="num">68</td><td>Sequence of stations → slab fields → max with the shell under the OML → one bounding box per frame</td><td>Probe at FR20 crown, side and keel reads −12.5 mm (half width)</td></tr>
+      <tr><td>Stringers (17)</td><td class="num">40</td><td>One crown tool rotated by a list of 40 angles, cut to a 30 mm band under the OML</td><td>−12.5 mm at STR01; crown gap +141 mm (half pitch)</td></tr>
+      <tr><td>Floor beams (17)</td><td class="num">52</td><td>One per cabin frame, top at z −600 mm, ending at the frame inner face</td><td>−10 mm under the floor, +246 mm between beams</td></tr>
+      <tr><td>Pressure bulkheads (17)</td><td class="num">2</td><td>Flat plates at 1,800 and L − 6,500; the aft one has 5 grommeted route penetrations tied to its station</td><td>−15 mm at both stations</td></tr>
+      <tr><td>Spars, ribs, center box (18)</td><td class="num">4 + 50 + 1</td><td>Cut between the starter's own spar planes in the undihedraled half-frame, then rotated and mirrored like the fuel tanks</td><td>−7.5 mm at RIB10 on both wings; front spar −9.6 mm</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Part IDs (FR01…, STR01…, FB05…, RIB01-L…) come from <code>spec/airframe_spec.py</code>, a Python spec that writes instance tables for baseline and ±2,000 mm. The notebook computes the same stations with Sequence blocks. Masses are envelope masses (solid sections), and the center wing box is still solid.</p>
+</section>
+
+<section>
+  <h3>Routes</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Route</th><th>Path</th><th>Length</th><th>Min. clearance</th><th>Min. bend</th></tr></thead>
+    <tbody>
+      <tr><td><span class="sw" style="background:#ff8000"></span>EFCS-1 / <span class="sw" style="background:#8c40d9"></span>EFCS-2</td><td>Avionics rack → sidewall → aft bulkhead → elevator/THS actuator (side 1 left, side 2 right)</td><td class="num">29.7 m</td><td class="num">14.7 mm</td><td class="num">250 mm</td></tr>
+      <tr><td><span class="sw" style="background:#ff8000"></span>WING-1 / <span class="sw" style="background:#8c40d9"></span>WING-2</td><td>Avionics rack → wing-root pass-through (FR26/27) → leading-edge bay → slat actuator</td><td class="num">17.8 m</td><td class="num">17.8 mm</td><td class="num">200 mm</td></tr>
+      <tr><td><span class="sw" style="background:#e61a1a"></span>FEEDER-1 / 2</td><td>Pylon connector → leading-edge bay → wing root → avionics rack</td><td class="num">13.4 m</td><td class="num">36.8 mm</td><td class="num">300 mm</td></tr>
+      <tr><td><span class="sw" style="background:#00ccd9"></span>CABIN</td><td>Crown route, segregated from the technical routes</td><td class="num">24.9 m</td><td class="num">66.7 mm</td><td class="num">straight</td></tr>
+      <tr><td><span class="sw" style="background:#1ab333"></span>HYD-GREEN / <span class="sw" style="background:#ffd900"></span>YELLOW</td><td>Main gear bay → aft bulkhead → tail actuator</td><td class="num">15.5 m</td><td class="num">15.5 mm</td><td class="num">60 mm</td></tr>
+      <tr><td><span class="sw" style="background:#2659f2"></span>HYD-BLUE</td><td>Cockpit → aft bulkhead → tail actuator (the brief's cockpit-to-tail line)</td><td class="num">32.5 m</td><td class="num">15.5 mm</td><td class="num">60 mm</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The rules come from public sources; exact A320 routes are in controlled Airbus manuals.</p>
+  <ul class="plain note">
+    <li>Side 1 and side 2 run on opposite sides, as in Airbus route numbering (odd left, even right).</li>
+    <li>Bend radius is at least 10 × bundle diameter for wiring and 3 × OD for hydraulic tube.</li>
+    <li>At least 9.5 mm (3/8 in) to structure, and clamps at most 600 mm apart: 428 clamps, one per frame crossing.</li>
+    <li>Wiring stays at least 50 mm from hydraulics and above it where practical. The one exception is 0.29 m beside the main gear bay, with a 97 mm gap.</li>
+  </ul>
+</section>
+
+<section class="col">
+  <span class="eyebrow">02 · Time per part</span>
+  <h2>Roughly how long each part took</h2>
+  <p class="note">Wall-clock times on 2026-11-11, read from session timestamps, including waiting on installs and builds.</p>
+</section>
+<section>
+  <div class="tbl"><table>
+    <thead><tr><th>Part</th><th>Time</th><th>What took the time</th></tr></thead>
+    <tbody>
+      <tr><td>Read brief + Slack, inspect starter offline, upgrade skills</td><td class="num">~1 h</td><td>The starter is in 6.3.3 format and the installed build was 6.2.2, so I read it with an offline <code>.ntop</code> parser first</td></tr>
+      <tr><td>Install 6.3.3, console SSH key</td><td class="num">~45 min</td><td>Mostly waiting; the key setup is a security change the user has to make</td></tr>
+      <tr><td>Airframe structure, verification, stretch test, mass</td><td class="num">~1 h 15 min</td><td>About 30 s of actual wiring per family; the rest was API surprises (F02, F03) and probe checks</td></tr>
+      <tr><td>Wiring research + 3D router + 10 routes</td><td class="num">~1 h 45 min</td><td>Making the bend radius fit through tight corners: edge checks, corner repair, wing-root pass-throughs</td></tr>
+      <tr><td>Build routes in nTop, verify on nTop bodies, colors</td><td class="num">~30 min</td><td>The verification probe of 12 k points took 9 min (F06); a color patch was rejected once (F08)</td></tr>
+      <tr><td>Live routing loop (Run Command) + stretch test</td><td class="num">~45 min</td><td>First full build 13 min; later changes about 3 min</td></tr>
+      <tr><td>Animation + repo prep</td><td class="num">~45 min</td><td>Render about 40 s; a 200 MB notebook needed Git LFS (F07)</td></tr>
+      <tr><td>Events 1 and 4, run remotely (2026-11-13)</td><td class="num">~1 h</td><td>About 20 min trying to open the GUI console remotely, then 11 headless runs of 2–3.5 min each</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="col">
+  <span class="eyebrow">03 · Tooling and agent workflow</span>
+  <h2>How the work was done</h2>
+  <p>One Claude Code session (Opus 5.5) drove nTop 6.3.3 through the Notebook API over the SSH console (<code>ntc.ps1</code>), using the 21 skills in <a href="https://github.com/nTopology/ntop-api-skills">ntop-api-skills</a>. The skills are junction-linked, so a <code>git pull</code> updates them. Each build step was one Python file sent with <code>ntc.ps1 -File</code>, named blocks only, inside <code>paused_updates()</code>, followed by build-state reads and field probes at points the spec predicts. A web-fetch subagent did part of the research. Everything else ran in one agent.</p>
+  <ul class="plain">
+    <li><b>Source of truth outside the notebook.</b> A Python spec owns part IDs and placement rules. The notebook computes the same rules natively with list processing, so it stays parametric after the script exits.</li>
+    <li><b>nTop as the geometry engine for search.</b> The router reads nTop fields sampled with <code>batch_probe</code> (1.6 M points in 65 s) plus an analytic mirror of the structure, checked against nTop probes to 0.01 mm. Every accepted route is then re-checked against the real nTop bodies.</li>
+    <li><b>Probe before build.</b> Exact block names, input names and versions are read from throwaway instances before writing any build code. This avoided all guessed-identifier failures.</li>
+    <li><b>The agent corrected itself.</b> Every failure was traced to a cause before retrying. Examples: a sign error in the cabin keep-out, a probe point taken 300 mm off a swept spar, and a stray block cleaned up from the build log.</li>
+    <li><b>Prompts that worked:</b> short, outcome-shaped asks ("build the frame family, verify it, then the rest"; "route the wiring as realistic as possible, take everything in the explorer into account"). The agent then proposed a plan with numbers before building.</li>
+  </ul>
+</section>
+
+<section>
+  <h3>The live routing loop in section 24</h3>
+  <pre class="mermaid">
+flowchart LR
+  A["FUSELAGE · wing skin · keep-outs"] --> B["evaluate on fixed grids<br/>export_point_map ×3"]
+  P["L · dihedral · spar planes"] --> C["command text"]
+  B -->|await ×3| C
+  C --> D["Run Command<br/>ntop_route_adapter.py"]
+  D -->|routes/*.csv| E["await → import_points<br/>per route"]
+  E --> F["polyline → tube field<br/>colored bodies"]
+  D -. rejected .-> X["route files deleted,<br/>imports fail visibly"]
+  </pre>
+  <p class="note">The pattern comes from my earlier cooling-channel workflow: an <code>await</code> chain orders the exports, the command and the imports. A cache keyed on parameters plus field values rounded to 0.01 mm makes a repeated geometry cost about 1 s instead of 90 s.</p>
+</section>
+
+<section class="col">
+  <span class="eyebrow">04 · Where the system broke</span>
+  <h2>Findings</h2>
+  <p>Each finding has its evidence. Several are in my beta-feedback log and can go to the feedback form.</p>
+</section>
+<section>
+  <ol class="log">
+    <li><div><b>The starter is in 6.3.3 format; the 6.2.x builds can't open it.</b><span class="chip part sev">blocked ~45 min</span><p>Production 6.2.2 and API build 6.2.0 were installed. I read the notebook offline (chunk parser → block graph and leaf values) to plan while 6.3.3 installed.</p></div></li>
+    <li><div><b>Property and list wires read back as empty.</b><span class="chip part sev">API</span><p><code>get_block_input</code> returns <code>None</code> for a property wire (<code>floor</code> → Sequence Count) and for a list feeding a scalar input. <code>get_block_input_meta</code> raises "is not a … value", which is the real success signal. The skill says the reverse.</p></div></li>
+    <li><div><b>A real into Operand A of a <code>real_field</code> op is refused.</b><span class="chip part sev">API</span><p>Operand B accepts it. The workaround is to connect the real's <code>scalar field</code> property. On the positive side, a dotted chain to a point coordinate (<code>center of gravity.x</code>) works on 6.3.3, which the skill says it shouldn't.</p></div></li>
+    <li><div><b>List processing scales well; the graph doesn't grow with the count.</b><span class="chip ok sev">worked</span><p>Frames 68 → 72 and floor beams 52 → 56 with the same block count. Every family stayed <code>e_OK</code> through ±2,000 mm and rebuilt in 13–16 s.</p></div></li>
+    <li><div><b>No colors, camera or screenshots from the console in the release build.</b><span class="chip part sev">missing</span><p>I set colors and transparency by patching the saved file. Images were rendered offline (F09).</p></div></li>
+    <li><div><b>Cross-component clearance queries are slow in nTop.</b><span class="chip part sev">scale</span><p>Evaluating 12 k route points against one union of 7 list-processed families took 542 s. The router's own search therefore uses sampled fields and an analytic mirror; nTop is used for final acceptance. This matches what others reported in the channel.</p></div></li>
+    <li><div><b>The saved notebook grows from 2.7 MB to 205 MB.</b><span class="chip part sev">scale</span><p>The live loop's imported grids (1.7 M points) end up in the build cache that is saved with the file. GitHub's 100 MB file limit then forces Git LFS.</p></div></li>
+    <li><div><b>Shortening the <code>view</code> chunk makes the file unopenable (error −60).</b><span class="chip part sev">file format</span><p>Same-length or longer edits open fine. I pad the JSON back to its original length. The skill's write side was unverified until now.</p></div></li>
+    <li><div><b>Rendering a large assembly is easier off the nTop meshes.</b><span class="chip desc sev">approach</span><p>Meshing 25 mm frames over a 37 m airframe at a useful tolerance is very slow. Sampling fields → marching cubes → VTK rendered 332 frames in about 40 s. Native camera and screenshot calls (days away) would remove this step.</p></div></li>
+    <li><div><b>Ordering Run Command after exports is undocumented.</b><span class="chip part sev">missing</span><p><code>export_point_map</code> exposes no properties, so the dependency has to come from <code>await&lt;any,any&gt;</code>. I found it in an existing notebook, not in the skills.</p></div></li>
+    <li><div><b>Run Command reports <code>e_OK</code> even when the script fails.</b><span class="chip part sev">API</span><p>The adapter deletes its outputs on rejection, so downstream imports fail visibly instead of showing stale routes. A first-run gap of 9 min between the exports and the command is still unexplained.</p></div></li>
+    <li><div><b>Headless nTop Automate runs the whole notebook, Run Command included, with the PC locked.</b><span class="chip ok sev">worked</span><p><code>ntopcl -j inputs.json -o out.json -p --trustnotebook</code> rebuilt the structure, re-exported the fields and re-ran the router in 2–3.5 min per run. That's how events 1 and 4 were run from a phone.</p></div></li>
+    <li><div><b>The GUI console can't be opened remotely, and a notebook has only one output.</b><span class="chip part sev">missing</span><p>nTop's menu bar isn't exposed to UI Automation, and a synthesized Ctrl+` doesn't reach a window on a locked desktop. For headless results, each value I wanted needed the output set offline and a run of its own: count and mass took two runs per case. Named multiple outputs would make one run enough.</p></div></li>
+    <li><div><b>The seed data conflicts with itself in places.</b><span class="chip desc sev">model</span><p>The explorer's avionics box overlaps the starter's nose gear, and its slat actuator sits ahead of the leading edge (25° vs 27° sweep). The starter's center tank and MLG keep-outs leave no room under the floor in the wing section. That last one is realistic: routes climb into the floor/sidewall corner there, as on real aircraft.</p></div></li>
+  </ol>
+</section>
+
+<section class="col">
+  <span class="eyebrow">05 · Architecture questions</span>
+  <h2>Answers to the brief's 13 questions</h2>
+  <p class="note">Status: <span class="chip ok">demonstrated</span> <span class="chip part">partial</span> <span class="chip desc">described</span> <span class="chip no">not addressed</span></p>
+</section>
+<section>
+  <div class="tbl"><table>
+    <thead><tr><th>Question</th><th>Approach</th><th>Status</th><th>Breaks first / depends on</th></tr></thead>
+    <tbody>
+      <tr><td><b>1 Identity</b></td><td>IDs from the spec, keyed to the nose datum: FRnn is frame n from the first station. In nTop the ID is the list index of the family. After +2,000 mm, FR01–FR68 keep their stations and FR69–FR72 are new at the tail.</td><td><span class="chip part">partial</span></td><td>nTop has no per-item identity, so renaming or reordering a list changes meaning. Depends on the spec staying the source of truth.</td></tr>
+      <tr><td><b>2 Hierarchy &amp; placement</b></td><td>Sections per subsystem; each family is a <code>list&lt;implicit&gt;</code> (one body per part). Wings mirror with <code>mirror_body</code> and dihedral comes from one shared rotate.</td><td><span class="chip part">partial</span></td><td>No assembly-tree object or instancing: each list item is evaluated separately. Would need Johann's instancing branch.</td></tr>
+      <tr><td><b>3 Roll-ups</b></td><td><code>mass_properties</code> per family union gives mass, volume and CG; the aircraft total is a sum.</td><td><span class="chip part">partial</span></td><td>Per-component values sit in lists the API can't read; zone and station groupings not done. One rib change recomputes the whole rib family.</td></tr>
+      <tr><td><b>4 Spatial relationships</b></td><td>The router's clearance field relates every route to structure. <code>clamps.csv</code> names the frame for each clamp. The bulkhead holes are explicit features tied to the bulkhead station.</td><td><span class="chip ok">demonstrated</span></td><td>Only route↔structure is captured. Querying it inside nTop is slow (F06).</td></tr>
+      <tr><td><b>5 Interfaces</b></td><td>Connector faces on equipment, bulkhead penetrations and wing-root pass-throughs are waypoint specs owned by <code>route_harness.py</code>. The router enforces clearance and bend radius at each one and re-plans when a side moves.</td><td><span class="chip part">partial</span></td><td>Defined in Python, not as nTop objects. A two-sided change negotiation isn't modeled.</td></tr>
+      <tr><td><b>6 Detailed editing</b></td><td>No drill-down part was extracted.</td><td><span class="chip no">not addressed</span></td><td>Natural next step: a rib or bracket as a custom block with its interface faces.</td></tr>
+      <tr><td><b>7 Analysis representations</b></td><td>Only envelope solids and mass properties.</td><td><span class="chip no">not addressed</span></td><td>Would need fidelity switches per family (envelope / idealized / sized).</td></tr>
+      <tr><td><b>8 Change propagation</b></td><td>Fuselage length → structure in 13–16 s → routes re-planned by Run Command in about 180 s total; a repeated geometry reuses the cache in about 1 s. Exported field values differ in the last digits between builds, so the cache key rounds them to 0.01 mm.</td><td><span class="chip ok">demonstrated</span></td><td>Every upstream edit re-runs the field exports (~90 s), even when routing isn't affected. Wing equipment boxes don't follow span or sweep yet.</td></tr>
+      <tr><td><b>9 Concurrent changes</b></td><td>Git on the project folder; the spec CSVs and <code>routes.json</code> diff cleanly.</td><td><span class="chip desc">described</span></td><td>The <code>.ntop</code> is binary (LFS) and can't be merged; conflicts aren't detected in nTop.</td></tr>
+      <tr><td><b>10 Access control</b></td><td>File and repo level only (private GitHub repo).</td><td><span class="chip no">not addressed</span></td><td>An engine-supplier view would need a part-level export of the envelope plus interfaces.</td></tr>
+      <tr><td><b>11 Agents</b></td><td>The agent made edits with no explicit link: it placed equipment, defined penetrations, and moved connectors to mid-bay. Validity was checked by rule checks in the router plus an independent probe of the nTop bodies; rejected runs delete their outputs.</td><td><span class="chip ok">demonstrated</span></td><td>Depends on the rules being written down. The agent can't see images in this build, so visual checks were offline renders.</td></tr>
+      <tr><td><b>12 Scale (10 M parts)</b></td><td>217 parts + 10 routes here; list processing kept the graph small.</td><td><span class="chip desc">described</span></td><td>Breaks first: cross-component queries (F06), then file size from the build cache (F07), then rendering many implicits. Would need instancing, a part database outside the notebook, and a spatial index for queries.</td></tr>
+      <tr><td><b>13 Phone only</b></td><td>Events 1 and 4 were driven from the Claude app over Remote Control while the PC was locked. nTop Automate ran the notebook headlessly; the GUI console wasn't needed.</td><td><span class="chip ok">demonstrated</span></td><td>Results are numbers only: no screenshots headless or remotely, and the GUI console can't be opened from a locked PC.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="col">
+  <span class="eyebrow">06 · Things to try on the model</span>
+  <h2>The brief's experiments and events</h2>
+  <p class="note">Each item from the brief's "Things to try" list, with the same status labels. Counts marked as computed come from the notebook's own rules, run outside nTop; the rest are from builds in nTop.</p>
+</section>
+<section>
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th>What I have</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td><b>Section analysis</b> (cut at a station, show every part on the plane)</td><td>Not built as a view. Every part family is a list of bodies with its own box, so a cut is a filter on station (frames, beams) plus a plane intersect on the rest. Easiest once the camera and screenshot calls ship.</td><td><span class="chip no">not addressed</span></td></tr>
+      <tr><td><b>Drill-down</b> (one part out to its own notebook with interfaces)</td><td>Not done. A rib is the obvious candidate: its inputs are the rib station, the two spar planes and the wing skin field, all already named variables.</td><td><span class="chip no">not addressed</span></td></tr>
+      <tr><td><b>First-principles analysis</b></td><td>Envelope mass, volume and CG per family through <code>mass_properties</code>. No load or sizing check.</td><td><span class="chip part">partial</span></td></tr>
+      <tr><td><b>Level-of-detail views</b></td><td>One section per subsystem, and display unions per family that can be hidden or shown together. The animation steps through skin → structure → systems this way, and the live API's visibility calls drive it.</td><td><span class="chip part">partial</span></td></tr>
+      <tr><td><b>Event 1:</b> span +5 % (34,000 → 35,700 mm)</td><td>Run headless with nTop Automate (<code>ntopcl</code>). Results:<ul class="plain">
+<li><b>Ribs:</b> 27 per wing, 54 total (stations 1,975 … 17,575 mm). The new tip rib is 75 mm inside the tip limit; nothing failed to fit.</li>
+<li><b>Mass:</b> right-wing rib mass 534.0 → 570.3 kg (+6.8 %, envelope masses).</li>
+<li><b>Routes:</b> the spar planes moved (front-spar kink y 5,950 → 6,248 mm). The router re-planned all 10 routes in 84 s and accepted them with clearances unchanged; the wing harnesses went from 17.83 to 17.84 m.</li>
+<li><b>Equipment:</b> the router's slat-actuator and pylon-connector positions moved only 6 mm and 3 mm, so the fixed boxes in the notebook still fit.</li>
+<li><b>Time:</b> 210 s for the whole run, including loading the 205 MB notebook.</li></ul></td><td><span class="chip ok">demonstrated</span></td></tr>
+      <tr><td><b>Event 2:</b> new 30 mm hole in Frame 23</td><td>FR23 is at x 12,726, 1.37 m ahead of the center tank. All 8 routes that cross that station pass inboard of the frame (r 1,810–1,833 mm against an inner face near 1,875), so this layout needs no hole. For a route that does cross a frame web, the aft-bulkhead penetrations show the mechanism: a hole whose position follows the part's station.</td><td><span class="chip part">partial</span></td></tr>
+      <tr><td><b>Event 3:</b> thicker web on Frame 23 at the same time</td><td>Frames are one list-processed family with one width, so a single-frame exception isn't possible yet. It would need a per-station parameter list (width by frame index) feeding the slab fields. Conflict detection between events 2 and 3 isn't modeled.</td><td><span class="chip desc">described</span></td></tr>
+      <tr><td><b>Event 4:</b> rib-pitch trade study from a phone</td><td>Run from the Claude app over Remote Control while the PC was locked. Rib pitch is a notebook variable, not a notebook input, so each value got its own notebook copy with that one stored value changed. Each copy ran headless twice: once for the rib count and once for the mass, because a notebook has only one output. About 2 min per run; the router wasn't affected, because rib pitch isn't upstream of it.
+<div class="tbl" style="margin-top:8px"><table><thead><tr><th>Rib pitch</th><th>Ribs per wing</th><th>Right-wing rib mass</th></tr></thead><tbody>
+<tr><td class="num">500 mm</td><td class="num">30</td><td class="num">633.3 kg</td></tr>
+<tr><td class="num">550 mm</td><td class="num">27</td><td class="num">582.9 kg</td></tr>
+<tr><td class="num">600 mm (baseline)</td><td class="num">25</td><td class="num">534.0 kg</td></tr>
+<tr><td class="num">650 mm</td><td class="num">23</td><td class="num">492.9 kg</td></tr>
+<tr><td class="num">700 mm</td><td class="num">22</td><td class="num">466.7 kg</td></tr></tbody></table></div>
+Without console screenshots, the phone gets numbers, not pictures.</td><td><span class="chip ok">demonstrated</span></td></tr>
+      <tr><td><b>Event 5:</b> engine supplier sees only the engine envelope and pylon interface</td><td>The seed has no engines. The pylon power connectors on the front spar are the only engine-side interface modeled.</td><td><span class="chip no">not addressed</span></td></tr>
+      <tr><td><b>Event 6:</b> tighter evacuation → exits and seat count</td><td>No cabin, seats or exits in this iteration.</td><td><span class="chip no">not addressed</span></td></tr>
+      <tr><td><b>Event 7:</b> 4-bolt pattern becomes 5</td><td>No catalog fasteners placed. The 428 clamp positions in <code>clamps.csv</code> are the closest thing.</td><td><span class="chip no">not addressed</span></td></tr>
+      <tr><td><b>Event 8:</b> aileron +10 % → bigger actuator, does it fit?</td><td>No control surfaces. The router's clearance field is the check that would flag it: grow the actuator envelope and re-run, and the routes either re-plan or the run is rejected.</td><td><span class="chip no">not addressed</span></td></tr>
+      <tr><td><b>Event 9:</b> swap an actuator placeholder for a detailed part</td><td>Routes attach only to connector points on the equipment faces, and the box enters the router as a keep-out envelope. A detailed part with the same connectors and an envelope that fits leaves everything upstream unchanged. The tail actuator box already moves with the fuselage length this way.</td><td><span class="chip desc">described</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <span class="eyebrow">07 · Next</span>
+  <div class="figs">
+    <figure><img src="data:image/png;base64,{{POSTER}}" alt="Closed airliner, three-quarter front view" width="800" height="450"><figcaption>Seed OML in nTop, as sampled for rendering.</figcaption></figure>
+    <figure><img src="data:image/png;base64,{{POSTER_ROUTES}}" alt="Transparent airliner showing frames and colored routes" width="800" height="450"><figcaption>Structure and routes, mid-animation.</figcaption></figure>
+  </div>
+  <ul class="plain col">
+    <li>Hollow the center wing box and give frames real sections, so the masses mean something.</li>
+    <li>Give the notebook named result outputs (or one results-table export) so a headless run reports everything in one pass.</li>
+    <li>Drive the wing equipment boxes from the router's output, so span and sweep changes stay consistent.</li>
+    <li>Extract one rib as a custom block with interface faces (questions 6 and 10).</li>
+    <li>Try native clearance queries (Ranjeeth's DLL) and Johann's instancing on the 217 parts.</li>
+    <li>Re-render inside nTop once camera and screenshot calls ship.</li>
+  </ul>
+  <p class="note col">Files: <a href="https://github.com/orcunbulat/Airliner_Challenge_Orcun">github.com/orcunbulat/Airliner_Challenge_Orcun</a>. The 3D router is <code>cooling_router/router3d.py</code> in my cooling-workflow package.</p>
+</section>
+
+</div>

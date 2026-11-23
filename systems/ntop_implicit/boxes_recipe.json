@@ -1,0 +1,66 @@
+{
+ "description": "",
+ "displayname": "",
+ "inputs": [],
+ "namespaces": [],
+ "name": "systems_boxes_import",
+ "version": [
+  1,
+  0,
+  0
+ ],
+ "body": [
+  {
+   "contents": {
+    "func": "import_mesh<file_path,unit_length_enum>[1.1.0]",
+    "type": "mesh",
+    "id": "m_EQUIPMENT",
+    "name": "import_mesh",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_import/EQUIPMENT.stl"
+      }
+     },
+     {
+      "type": "unit_length_enum",
+      "value": {
+       "id": "mm"
+      }
+     }
+    ]
+   },
+   "id": "inst_EQUIPMENT",
+   "name": "Systems equipment, PSUs and seat boxes",
+   "type": "mesh",
+   "variable": true
+  },
+  {
+   "contents": {
+    "func": "import_mesh<file_path,unit_length_enum>[1.1.0]",
+    "type": "mesh",
+    "id": "m_CABIN",
+    "name": "import_mesh",
+    "inputs": [
+     {
+      "type": "file_path",
+      "value": {
+       "val": "C:/Users/orcunbulat/Documents/nTop-AI/Airliner_Challenge/Airliner_Challenge_Orcun/systems/ntop_import/CABIN.stl"
+      }
+     },
+     {
+      "type": "unit_length_enum",
+      "value": {
+       "id": "mm"
+      }
+     }
+    ]
+   },
+   "id": "inst_CABIN",
+   "name": "Cabin interior (seats, bins, galleys, lavatories)",
+   "type": "mesh",
+   "variable": true
+  }
+ ]
+}

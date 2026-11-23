@@ -1,0 +1,505 @@
+{
+ "sections": {
+  "14 - Visualization": [
+   [
+    "OML Viz",
+    "core.var<list<implicit>>"
+   ],
+   [
+    "Fuselage Curves Viz",
+    "core.var<list<curve_interface>>"
+   ],
+   [
+    "Fuel Viz",
+    "core.var<list<implicit>>"
+   ],
+   [
+    "Gear Deployed Viz",
+    "core.var<list<implicit>>"
+   ],
+   [
+    "Gear Stowed Viz",
+    "core.var<list<implicit>>"
+   ]
+  ],
+  "19 - Airframe Display": [
+   [
+    "Frames (display)",
+    "core.var<implicit>"
+   ],
+   [
+    "Stringers (display)",
+    "core.var<implicit>"
+   ],
+   [
+    "Floor beams (display)",
+    "core.var<implicit>"
+   ],
+   [
+    "Bulkheads (display)",
+    "core.var<implicit>"
+   ],
+   [
+    "Ribs R (display)",
+    "core.var<implicit>"
+   ],
+   [
+    "Ribs L (display)",
+    "core.var<implicit>"
+   ],
+   [
+    "Spars and center box (display)",
+    "core.var<implicit>"
+   ]
+  ],
+  "21 - Harness Routing": [
+   [
+    "Router keep-out (starter systems)",
+    "core.var<implicit>"
+   ],
+   [
+    "Check: primary structure",
+    "core.var<implicit>"
+   ]
+  ],
+  "22 - Harness Routes": [
+   [
+    "EFCS-1 centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "EFCS-1 (harness)",
+    "core.var<real_field>"
+   ],
+   [
+    "WING-1 centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "WING-1 (harness)",
+    "core.var<real_field>"
+   ],
+   [
+    "FEEDER-1 centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "FEEDER-1 (harness)",
+    "core.var<real_field>"
+   ],
+   [
+    "EFCS-2 centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "EFCS-2 (harness)",
+    "core.var<real_field>"
+   ],
+   [
+    "WING-2 centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "WING-2 (harness)",
+    "core.var<real_field>"
+   ],
+   [
+    "FEEDER-2 centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "FEEDER-2 (harness)",
+    "core.var<real_field>"
+   ],
+   [
+    "CABIN centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "CABIN (harness)",
+    "core.var<real_field>"
+   ],
+   [
+    "HYD-GREEN centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "HYD-GREEN (tube)",
+    "core.var<real_field>"
+   ],
+   [
+    "HYD-YELLOW centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "HYD-YELLOW (tube)",
+    "core.var<real_field>"
+   ],
+   [
+    "HYD-BLUE centerline",
+    "core.var<polycurve>"
+   ],
+   [
+    "HYD-BLUE (tube)",
+    "core.var<real_field>"
+   ],
+   [
+    "EFCS-1 box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "WING-1 box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "FEEDER-1 box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "EFCS-2 box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "WING-2 box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "FEEDER-2 box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "CABIN box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "HYD-GREEN box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "HYD-YELLOW box",
+    "core.var<bounding_box>"
+   ],
+   [
+    "HYD-BLUE box",
+    "core.var<bounding_box>"
+   ]
+  ],
+  "23 - Systems Equipment": [
+   [
+    "Avionics rack L (side 1)",
+    "core.var<box>"
+   ],
+   [
+    "Avionics rack R (side 2)",
+    "core.var<box>"
+   ],
+   [
+    "Elevator-THS actuator (tail)",
+    "core.var<box>"
+   ],
+   [
+    "Slat actuator (local)",
+    "core.var<box>"
+   ],
+   [
+    "Slat actuator R",
+    "core.var<box>"
+   ],
+   [
+    "Slat actuator L",
+    "core.var<implicit>"
+   ],
+   [
+    "Pylon power connector (local)",
+    "core.var<box>"
+   ],
+   [
+    "Pylon power connector R",
+    "core.var<box>"
+   ],
+   [
+    "Pylon power connector L",
+    "core.var<implicit>"
+   ],
+   [
+    "Aft bulkhead penetrations",
+    "core.var<implicit>"
+   ],
+   [
+    "Penetration EFCS-1",
+    "core.var<cylinder>"
+   ],
+   [
+    "Penetration EFCS-2",
+    "core.var<cylinder>"
+   ],
+   [
+    "Penetration HYD-GREEN",
+    "core.var<cylinder>"
+   ],
+   [
+    "Penetration HYD-BLUE",
+    "core.var<cylinder>"
+   ],
+   [
+    "Penetration HYD-YELLOW",
+    "core.var<cylinder>"
+   ]
+  ],
+  "24 - Harness Live Routing": [
+   [
+    "Live grid path fuselage",
+    "core.var<text>"
+   ],
+   [
+    "Live export path fuselage",
+    "core.var<text>"
+   ],
+   [
+    "Live grid fuselage",
+    "core.var<list<point>>"
+   ],
+   [
+    "Live export fuselage",
+    "core.var<point_map_file>"
+   ],
+   [
+    "Live grid path wing_inner_local",
+    "core.var<text>"
+   ],
+   [
+    "Live export path wing_inner_local",
+    "core.var<text>"
+   ],
+   [
+    "Live grid wing_inner_local",
+    "core.var<list<point>>"
+   ],
+   [
+    "Live export wing_inner_local",
+    "core.var<point_map_file>"
+   ],
+   [
+    "Live grid path keepout",
+    "core.var<text>"
+   ],
+   [
+    "Live export path keepout",
+    "core.var<text>"
+   ],
+   [
+    "Live grid keepout",
+    "core.var<list<point>>"
+   ],
+   [
+    "Live export keepout",
+    "core.var<point_map_file>"
+   ],
+   [
+    "Harness command prefix",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 00",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 01",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 02",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 03",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 04",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 05",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 06",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 07",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 08",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 09",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 10",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 11",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 12",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 13",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 14",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 15",
+    "core.var<text>"
+   ],
+   [
+    "Harness param 16",
+    "core.var<text>"
+   ],
+   [
+    "Harness command parts",
+    "core.var<list<text>>"
+   ],
+   [
+    "Harness command (raw)",
+    "core.var<text>"
+   ],
+   [
+    "Harness command",
+    "core.var<text>"
+   ],
+   [
+    "Harness working directory",
+    "core.var<text>"
+   ],
+   [
+    "Route harnesses (router)",
+    "core.var<command_output>"
+   ],
+   [
+    "EFCS-1 live path",
+    "core.var<text>"
+   ],
+   [
+    "EFCS-1 live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "WING-1 live path",
+    "core.var<text>"
+   ],
+   [
+    "WING-1 live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "FEEDER-1 live path",
+    "core.var<text>"
+   ],
+   [
+    "FEEDER-1 live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "EFCS-2 live path",
+    "core.var<text>"
+   ],
+   [
+    "EFCS-2 live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "WING-2 live path",
+    "core.var<text>"
+   ],
+   [
+    "WING-2 live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "FEEDER-2 live path",
+    "core.var<text>"
+   ],
+   [
+    "FEEDER-2 live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "CABIN live path",
+    "core.var<text>"
+   ],
+   [
+    "CABIN live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "HYD-GREEN live path",
+    "core.var<text>"
+   ],
+   [
+    "HYD-GREEN live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "HYD-YELLOW live path",
+    "core.var<text>"
+   ],
+   [
+    "HYD-YELLOW live points",
+    "core.var<list<point>>"
+   ],
+   [
+    "HYD-BLUE live path",
+    "core.var<text>"
+   ],
+   [
+    "HYD-BLUE live points",
+    "core.var<list<point>>"
+   ]
+  ]
+ },
+ "mesh_to_implicit": [
+  "draft_angle<mesh,vector,real,integer,integer,real,real,implicit>",
+  "mesh_to_convergent_brep<implicit,implicit,real_field,bool,bool,real_field,bool,real,bool,real,text,bool>[6.2.0]",
+  "mesh_to_convergent_brep<implicit,implicit,real_field,bool,list<implicit>,real_field,bool,real,bool,real,text,bool>[6.2.0]",
+  "mesh_to_convergent_brep<implicit,implicit,real_field,bool,real>[6.2.0]",
+  "fe_boundary_by_implicit<fe_mesh,fe_boundary_enum,implicit,bool,real,text>[5.52.0]",
+  "ntoptoolkits.design_analysis.fe_lattice_connector<fe_mesh,fe_mesh,implicit,real>",
+  "fe_region_by_implicit<fe_mesh,fe_region_enum,implicit,bool,real,text>[5.52.0]",
+  "ntoptoolkits.design_analysis.fe_volume_mesh_from_implicit<implicit,real,real,geometric_order_enum>",
+  "implicit_from_mesh<mesh>",
+  "ntoptoolkits.shared.infill_voronoi_lattice<implicit,real_field,integer,real_field,bool,mesh>[2.1.0]",
+  "ntoptoolkits.shared.infill_voronoi_lattice<implicit,real_field,integer,real_field,bool,mesh>[2.0.0]",
+  "implicit_to_mesh<implicit,real,real,bool,bool>[2.5.0]",
+  "implicit_to_mesh<implicit,real,real,integer,implicit,bool>[2.5.0]",
+  "mesh_from_implicit_body_2<implicit,real>",
+  "implicit_to_mesh<implicit,real,real,bool,bool>[2.4.0]",
+  "implicit_to_mesh<implicit,real,real,integer,implicit,bool>[2.4.0]",
+  "implicit_to_mesh<implicit,real,real,bool,bool>[2.3.0]",
+  "implicit_to_mesh<implicit,real,real,integer,implicit,bool>[2.3.0]",
+  "implicit_to_mesh<implicit,real,real,bool,bool>[2.2.0]",
+  "implicit_to_mesh<implicit,real,real,integer,implicit,bool>[2.2.0]"
+ ],
+ "union": [
+  "boolean_union<blend_enum,real_field,list<implicit>>[5.44.0]",
+  "boolean_union<blend_enum,real_field,list<implicit>>[1.1.0]",
+  "boolean_union<blend_enum,real_field,list<implicit>>",
+  "slice_stack_boolean_union<list<slice_stack>>"
+ ],
+ "OML Viz": {
+  "name": "Implicit Body List",
+  "id": "Implicit Body List_24",
+  "funcId": "core.list<implicit>"
+ }
+}

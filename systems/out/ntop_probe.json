@@ -1,0 +1,125 @@
+{
+ "import": [
+  "import_fe_mesh<file_path,unit_length_enum>",
+  "import_mesh<file_path,unit_length_enum>[1.1.0]",
+  "import_mesh<file_path,unit_length_enum>",
+  "import_multi_region_mesh<file_path,unit_length_enum>[5.51.0]"
+ ],
+ "methods": [
+  "PauseMode",
+  "add_block",
+  "add_floating_comment",
+  "add_point_variable",
+  "add_real_variable",
+  "add_section",
+  "add_variable",
+  "add_vector_variable",
+  "append_to_list",
+  "block_state",
+  "clear_block_input",
+  "close_current_open_custom_block",
+  "collapse_section",
+  "connect_block_property",
+  "current_open_custom_block",
+  "delete_block",
+  "delete_section",
+  "delete_variable",
+  "embed_custom_block",
+  "expand_section",
+  "export_as_recipe",
+  "get_block_comment",
+  "get_block_func_id",
+  "get_block_input",
+  "get_block_input_meta",
+  "get_block_input_units",
+  "get_block_inside_variable",
+  "get_block_output_meta",
+  "get_block_visibility",
+  "get_floating_comment",
+  "import_recipe",
+  "list_available_blocks",
+  "list_block_inputs",
+  "list_block_properties",
+  "list_blocks",
+  "list_custom_blocks",
+  "list_sections",
+  "list_variables",
+  "move_block",
+  "move_block_to_body",
+  "move_block_to_input",
+  "new_notebook",
+  "open_custom_block",
+  "open_notebook",
+  "pause_updates",
+  "paused_updates",
+  "rename_variable",
+  "resume_updates",
+  "save_notebook",
+  "save_notebook_as",
+  "set_block_as_output",
+  "set_block_comment",
+  "set_block_input",
+  "set_block_input_units",
+  "set_block_visibility",
+  "update_floating_comment",
+  "updates_paused"
+ ],
+ "cand": [
+  "import_mesh<file_path,unit_length_enum>[1.1.0]",
+  "import_mesh<file_path,unit_length_enum>"
+ ],
+ "probe": {
+  "import_mesh<file_path,unit_length_enum>[1.1.0]": {
+   "inputs": [
+    {
+     "name": "Path",
+     "type": "file_path",
+     "isReturnValue": false
+    },
+    {
+     "name": "Units",
+     "type": "unit_length_enum",
+     "isReturnValue": false
+    },
+    {
+     "name": "Mesh_0",
+     "type": "mesh",
+     "isReturnValue": true
+    }
+   ],
+   "set_path": "Parameter \"Path\" of block \"Mesh_0\" has type \"file_path\", which cannot be set yet; only \"real\", \"vector\", \"point\", \"bool\", \"integer\" and \"text\" parameters can.",
+   "state": {
+    "blockId": "Mesh_0",
+    "buildState": "e_DIRTY",
+    "pauseState": "e_UNPAUSED"
+   },
+   "id": "Mesh_0"
+  },
+  "import_mesh<file_path,unit_length_enum>": {
+   "inputs": [
+    {
+     "name": "Path",
+     "type": "file_path",
+     "isReturnValue": false
+    },
+    {
+     "name": "Units",
+     "type": "unit_length_enum",
+     "isReturnValue": false
+    },
+    {
+     "name": "Mesh_1",
+     "type": "mesh",
+     "isReturnValue": true
+    }
+   ],
+   "set_path": "Parameter \"Path\" of block \"Mesh_1\" has type \"file_path\", which cannot be set yet; only \"real\", \"vector\", \"point\", \"bool\", \"integer\" and \"text\" parameters can.",
+   "state": {
+    "blockId": "Mesh_1",
+    "buildState": "e_DIRTY",
+    "pauseState": "e_UNPAUSED"
+   },
+   "id": "Mesh_1"
+  }
+ }
+}
